@@ -1,0 +1,380 @@
+[
+  {
+    "day": 1, "week": 1, "layoutVariant": "a", "isMilestone": false,
+    "title": "El primer movimiento",
+    "objective": "Dar el primer paso y activar tu cuerpo.",
+    "quote": "No necesitas motivación perfecta, solo un primer movimiento.",
+    "microlearning": {
+      "heading": "Por qué la barriga se siente inflamada",
+      "body": "La hinchazón abdominal casi nunca es grasa acumulada de un día para otro: es, la mayoría de las veces, una respuesta inflamatoria a lo que comiste y a cómo viviste las últimas horas — sodio, ultraprocesados, poca agua, poco movimiento. Por eso el primer día del protocolo no exige esfuerzo intenso: exige quitar lo que sobra y empezar a moverte con intención."
+    },
+    "movement": { "title": "Camina 10 minutos", "body": "Paso suave y constante, atenta a tu respiración y con la espalda erguida. No es cardio intenso: es una señal para tu cuerpo de que el movimiento vuelve a ser parte del día." },
+    "nutrition": { "title": "Fuera los ultraprocesados", "body": "Elimina hoy embutidos, snacks industrializados y comidas listas. Sustitúyelos por opciones simples y frescas en cada comida — tu digestión lo va a notar antes que la balanza." },
+    "hydration": { "title": "2 litros, en sorbos pequeños", "body": "Repártelos a lo largo del día en vez de tomarlos de una sola vez: así tu cuerpo los aprovecha mejor y evitas la sensación de pesadez." },
+    "todayTarget": "Bebe 2L de agua hoy, en sorbos pequeños.",
+    "advice": "Prepara desde hoy tu botella de agua visible — el ambiente decide más que la fuerza de voluntad.",
+    "badges": { "difficulty": "Fácil", "time": "10 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Qué sensación quiero recordar al final de este primer día?",
+    "photoDescription": "Primer plano de unos pies descalzos dando el primer paso sobre un sendero de tierra clara, luz de mañana suave, tonos verdes y arena."
+  },
+  {
+    "day": 2, "week": 1, "layoutVariant": "b", "isMilestone": false,
+    "title": "Sumar sin presión",
+    "objective": "Sumar tu primer hábito alimentario sin presión.",
+    "quote": "Un cambio pequeño y sostenido vale más que diez cambios que no duran.",
+    "microlearning": {
+      "heading": "El transverso abdominal, tu faja natural",
+      "body": "Debajo del músculo que se ve en el espejo hay uno que no se ve: el transverso abdominal, una banda que envuelve tu cintura como un corsé natural. Activarlo con la respiración —como en los hipopresivos— mejora la postura y la sensación de firmeza mucho antes de que cualquier cambio sea visible."
+    },
+    "movement": { "title": "15 abdominales hipopresivos", "body": "Contrae el abdomen mientras exhalas todo el aire, sostén 3-5 segundos y repite con calma. La técnica importa más que la velocidad." },
+    "nutrition": { "title": "Jengibre en tu té de la mañana", "body": "Agrega una rodaja fresca — es un aliado suave de la digestión y le da un pequeño empujón a tu metabolismo desde temprano." },
+    "hydration": { "title": "Hidratación distribuida", "body": "En vez de concentrar el agua en un par de momentos, llévala contigo y bebe con regularidad entre una actividad y otra." },
+    "todayTarget": "Mastica despacio, al menos 20 veces por bocado.",
+    "advice": "Elige una sola comida hoy para practicar comer sin pantallas — el resto del día puede seguir igual.",
+    "badges": { "difficulty": "Fácil", "time": "15 min", "priority": "Media" },
+    "reflectionQuestion": "¿En qué momento del día se me hace más fácil hidratarme?",
+    "photoDescription": "Taza de té humeante con una rodaja de jengibre flotando, sobre una mesa de madera clara junto a una ventana con luz natural."
+  },
+  {
+    "day": 3, "week": 1, "layoutVariant": "c", "isMilestone": false,
+    "title": "El descanso también cuenta",
+    "objective": "Aumentar el ritmo y proteger tu descanso.",
+    "quote": "El descanso también es parte del protocolo, no una excepción.",
+    "microlearning": {
+      "heading": "Cortisol, pantallas y barriga inflamada",
+      "body": "Dormir mal eleva el cortisol, la hormona del estrés — y el cortisol alto favorece la retención de líquidos y la sensación de hinchazón, además de aumentar el antojo por azúcar al día siguiente. La luz azul de las pantallas antes de dormir retrasa la producción de melatonina y afecta la calidad del sueño profundo, justo cuando tu cuerpo más lo necesita para reparar."
+    },
+    "movement": { "title": "Camina 20 minutos, ritmo más vivo", "body": "Busca elevar ligeramente la frecuencia cardíaca sin llegar a sofocarte — un poco más rápido que el día 1." },
+    "nutrition": { "title": "Menos sal, más sabor", "body": "Reduce la sal agregada en tus comidas de hoy y prueba sustituirla por hierbas, limón o especias: dan sabor sin retener líquidos." },
+    "hydration": { "title": "Una botella como recordatorio", "body": "Llévala contigo a todos lados hoy — verla es suficiente para recordar beber, sin necesidad de forzarte." },
+    "todayTarget": "Evita pantallas 1 hora antes de dormir.",
+    "advice": "Si necesitas una alarma para recordarlo, ponla 1 hora antes de tu hora ideal de dormir, no a la hora de dormir.",
+    "badges": { "difficulty": "Fácil", "time": "20 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Qué rutina nocturna me ayudaría a dormir mejor esta semana?",
+    "photoDescription": "Mesa de noche con un libro abierto, una vela apagada y un teléfono boca abajo, luz cálida tenue, ambiente de calma nocturna."
+  },
+  {
+    "day": 4, "week": 1, "layoutVariant": "a", "isMilestone": false,
+    "title": "Fortalecer con constancia",
+    "objective": "Fortalecer tu centro con constancia, no intensidad.",
+    "quote": "No se trata de hacer más, se trata de no parar.",
+    "microlearning": {
+      "heading": "Fibra: la aliada silenciosa de la saciedad",
+      "body": "La fibra no se digiere como otros nutrientes — viaja más lento por tu sistema, alarga la sensación de saciedad y alimenta a las bacterias buenas de tu intestino, que están directamente relacionadas con la inflamación abdominal. Empezar el día con fibra, como en la avena, es una de las decisiones de mayor impacto con menor esfuerzo."
+    },
+    "movement": { "title": "Plancha abdominal", "body": "3 series de 20 segundos, cuerpo alineado desde los hombros hasta los talones, sin dejar caer la cadera." },
+    "nutrition": { "title": "Fibra desde el desayuno", "body": "La avena es una opción simple que ayuda a la sensación de saciedad y al tránsito intestinal — pruébala hoy." },
+    "hydration": { "title": "Agua tibia matutina", "body": "Además del vaso al despertar, mantén una botella a mano para seguir hidratándote durante el día." },
+    "todayTarget": "Bebe agua tibia con limón al despertar.",
+    "advice": "Deja la avena remojando la noche anterior — reduce la fricción de la mañana a cero.",
+    "badges": { "difficulty": "Fácil", "time": "15 min", "priority": "Media" },
+    "reflectionQuestion": "¿Qué comida de hoy me dejó más satisfecha por más tiempo?",
+    "photoDescription": "Bowl de avena con frutos rojos y semillas, luz natural cenital, mantel de lino color crema, composición minimalista."
+  },
+  {
+    "day": 5, "week": 1, "layoutVariant": "b", "isMilestone": false,
+    "title": "El agua como base",
+    "objective": "Sostener el hábito del agua como base de todo lo demás.",
+    "quote": "Hidratarte es el cambio más simple con el efecto más real.",
+    "microlearning": {
+      "heading": "La paradoja del agua y la retención",
+      "body": "Suena contraintuitivo, pero beber menos agua no reduce la hinchazón — la empeora. Cuando el cuerpo recibe poca agua, interpreta escasez y retiene la que tiene, como reserva. Beber lo suficiente, de forma constante, le indica a tu cuerpo que puede soltar lo que no necesita. Es, probablemente, el hábito con mejor relación esfuerzo-resultado de todo el protocolo."
+    },
+    "movement": { "title": "Estiramiento abdominal guiado", "body": "15 minutos de torsión y extensión de tronco, lento y consciente, para liberar tensión en la zona media." },
+    "nutrition": { "title": "Fuera gaseosas y jugos de caja", "body": "Cambia por agua, agua saborizada natural o infusiones sin azúcar — solo por hoy, nota la diferencia." },
+    "hydration": { "title": "Botella siempre visible", "body": "Tenerla a la vista es, en sí mismo, el recordatorio más efectivo para beber con regularidad." },
+    "todayTarget": "Camina al menos 5.000 pasos hoy.",
+    "advice": "Agrega rodajas de pepino o menta a tu botella — hace que beber agua se sienta como un pequeño placer, no una tarea.",
+    "badges": { "difficulty": "Fácil", "time": "15 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Noté alguna diferencia en la hinchazón desde el día 1?",
+    "photoDescription": "Jarra de vidrio con agua, pepino y menta, gotas de condensación, fondo de piedra clara y plantas verdes desenfocadas."
+  },
+  {
+    "day": 6, "week": 1, "layoutVariant": "c", "isMilestone": false,
+    "title": "Comer con atención",
+    "objective": "Comer con atención, no con prisa.",
+    "quote": "Comer despacio es una forma de respetar tu cuerpo.",
+    "microlearning": {
+      "heading": "Los 20 minutos que decide tu cerebro",
+      "body": "Tu cerebro tarda, en promedio, unos 20 minutos en recibir la señal de saciedad que envía el estómago. Comer rápido significa comer más de lo necesario antes de que esa señal llegue. Comer despacio, sin distracciones, no es solo un gesto de calma: es una herramienta fisiológica real para comer la cantidad que tu cuerpo efectivamente necesita."
+    },
+    "movement": { "title": "Caminata + sentadillas", "body": "25 minutos de caminata combinados con 3 series de 15 sentadillas, controlando el descenso y el peso en los talones." },
+    "nutrition": { "title": "Una comida sin pantallas", "body": "Elige al menos una comida del día para comerla despacio y sin distracciones, masticando cada bocado más veces de lo habitual." },
+    "hydration": { "title": "Antes de cada comida", "body": "Un vaso de agua al despertar y otro antes de cada comida principal — ayuda también a regular el apetito." },
+    "todayTarget": "Duerme 7-8 horas esta noche.",
+    "advice": "Pon los cubiertos sobre la mesa entre bocado y bocado — es un truco simple para bajar el ritmo sin pensarlo.",
+    "badges": { "difficulty": "Fácil", "time": "25 min", "priority": "Media" },
+    "reflectionQuestion": "¿Cómo se sintió comer sin prisa, comparado con mi ritmo habitual?",
+    "photoDescription": "Mesa servida con un plato colorido de vegetales y proteína, cubiertos apoyados con calma, servilleta de tela, luz cálida de atardecer."
+  },
+  {
+    "day": 7, "week": 1, "layoutVariant": "milestone", "isMilestone": true,
+    "title": "Primera semana sostenida",
+    "objective": "Cerrar tu primera semana y reconocer tu esfuerzo.",
+    "quote": "Llegaste hasta el día 7. Eso ya es evidencia de que puedes sostenerlo.",
+    "microlearning": {
+      "heading": "Por qué la primera semana es la más difícil",
+      "body": "Un hábito nuevo exige más energía mental las primeras veces, porque tu cerebro todavía no lo automatizó — cada decisión se siente como una decisión consciente. Llegar al día 7 no significa que ya sea fácil: significa que sostuviste el esfuerzo consciente lo suficiente como para que la semana 2 empiece a sentirse distinta. Eso es, exactamente, lo que este día celebra."
+    },
+    "movement": { "title": "Descanso activo", "body": "15-20 minutos de yoga suave o estiramientos generales, priorizando la respiración profunda sobre la intensidad." },
+    "nutrition": { "title": "Día de reset", "body": "Elige al menos una comida completamente 'limpia' — proteína, vegetales y una fuente de carbohidrato natural, sin ultraprocesados." },
+    "hydration": { "title": "Cierre de semana hidratada", "body": "Distribuye tu hidratación a lo largo del día, como ya se volvió costumbre esta semana." },
+    "todayTarget": "¡Celebra tu semana! Toma tus medidas.",
+    "advice": "Antes de tomar medidas, relee tu compromiso inicial — vas a notar que ya cambiaste algo más que tu cintura.",
+    "badges": { "difficulty": "Recuperación", "time": "20 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Qué día fue el más difícil esta semana y qué hizo que igual lo sostuviera?",
+    "photoDescription": "Vista cenital de un cuaderno abierto con una semana marcada con checks a mano, taza de té al lado, luz de mañana sobre madera clara."
+  },
+  {
+    "day": 8, "week": 2, "layoutVariant": "a", "isMilestone": false,
+    "title": "Subir un escalón",
+    "objective": "Subir un escalón sin perder la base que ya construiste.",
+    "quote": "Tu cuerpo ya está listo para un poco más.",
+    "microlearning": {
+      "heading": "Los oblicuos y la geometría de la cintura",
+      "body": "La sensación de cintura definida no depende solo del recto abdominal (el músculo central), sino de los oblicuos, que envuelven los costados en diagonal. Trabajarlos con movimientos rotacionales controlados —como el que harás hoy— tiene más impacto en la forma de la cintura que repetir el mismo ejercicio frontal todos los días."
+    },
+    "movement": { "title": "Bicicleta abdominal", "body": "3 series de 15 repeticiones por lado, llevando el codo hacia la rodilla opuesta con control, sin tirar del cuello." },
+    "nutrition": { "title": "Té de manzanilla post-comida", "body": "Una taza después de una comida es un aliado suave para la digestión y la sensación de hinchazón." },
+    "hydration": { "title": "La botella como aliada visual", "body": "Llevarla contigo sigue siendo, en la semana 2, el recordatorio más simple y efectivo." },
+    "todayTarget": "Evita harina blanca hoy.",
+    "advice": "Cambia el pan blanco por su versión integral solo hoy — es un ajuste, no una prohibición permanente.",
+    "badges": { "difficulty": "Media", "time": "20 min", "priority": "Media" },
+    "reflectionQuestion": "¿Qué cambió en mi energía entre el día 1 y hoy?",
+    "photoDescription": "Manzanilla seca y una tetera de cerámica clara sobre una superficie de piedra, vapor visible, luz suave lateral."
+  },
+  {
+    "day": 9, "week": 2, "layoutVariant": "b", "isMilestone": false,
+    "title": "Empezar bien el día",
+    "objective": "Priorizar proteína en cada comida.",
+    "quote": "Lo que comes primero en el día define cómo te sientes el resto de él.",
+    "microlearning": {
+      "heading": "Proteína: saciedad que dura horas",
+      "body": "De los tres macronutrientes, la proteína es la que más tiempo mantiene la sensación de saciedad y la que exige más energía al cuerpo para digerirla. Empezar el día con una fuente de proteína real —huevo, yogur natural, legumbres— reduce el antojo de media mañana mucho más que cualquier fuerza de voluntad."
+    },
+    "movement": { "title": "Camina 30 minutos, buen ritmo", "body": "Uno de los movimientos más simples y efectivos para sostener el metabolismo activo todo el día." },
+    "nutrition": { "title": "Proteína en cada comida principal", "body": "Incluye huevo, pollo, pescado o legumbres en cada una de tus comidas principales de hoy." },
+    "hydration": { "title": "También por la tarde", "body": "Sigue bebiendo agua durante la tarde, no solo antes del almuerzo — es cuando más se olvida." },
+    "todayTarget": "Bebe 500 ml de agua antes del almuerzo.",
+    "advice": "Deja lista una fuente de proteína de fácil acceso (huevos duros, yogur) para cuando el hambre llegue rápido.",
+    "badges": { "difficulty": "Media", "time": "30 min", "priority": "Alta" },
+    "reflectionQuestion": "¿En qué comida me costó más incluir proteína hoy?",
+    "photoDescription": "Plato con huevos, aguacate y hojas verdes recién servido, luz natural de mañana, mesa de madera clara junto a una ventana."
+  },
+  {
+    "day": 10, "week": 2, "layoutVariant": "c", "isMilestone": false,
+    "title": "La postura también cuenta",
+    "objective": "Mejorar tu postura mientras fortaleces el abdomen.",
+    "quote": "La postura cambia antes que la medida — y también cuenta.",
+    "microlearning": {
+      "heading": "Presión intraabdominal y postura",
+      "body": "Cuando te encorvas, el abdomen pierde tono de sostén y la barriga tiende a proyectarse hacia adelante, incluso sin cambio real de medidas. Mantenerte erguida activa naturalmente el core como sostén postural — es, literalmente, un ejercicio abdominal que puedes practicar todo el día sin darte cuenta."
+    },
+    "movement": { "title": "Plancha lateral", "body": "2 series de 20 segundos por lado, cadera elevada y cuerpo en línea recta — activa el oblicuo." },
+    "nutrition": { "title": "Cambia el dulce por fruta", "body": "El postre o snack dulce de hoy, cámbialo por una fruta entera: mismo sabor dulce, más fibra, menor impacto en tu energía." },
+    "hydration": { "title": "Botella siempre a la vista", "body": "Mantenla visible y bebe con regularidad a lo largo del día, como ya es costumbre." },
+    "todayTarget": "Mantente erguida todo el día.",
+    "advice": "Pon un recordatorio silencioso a media tarde — es cuando la postura suele decaer más.",
+    "badges": { "difficulty": "Media", "time": "20 min", "priority": "Media" },
+    "reflectionQuestion": "¿En qué momentos del día noto que se me cae la postura?",
+    "photoDescription": "Silueta de una mujer caminando erguida en una calle arbolada, luz de tarde, tonos verdes y dorados, composición amplia y serena."
+  },
+  {
+    "day": 11, "week": 2, "layoutVariant": "a", "isMilestone": false,
+    "title": "Sumar intensidad con forma",
+    "objective": "Sumar intensidad sin sacrificar la forma.",
+    "quote": "Constancia con buena forma vale más que velocidad.",
+    "microlearning": {
+      "heading": "Carbohidratos rápidos y la sensación de hinchazón",
+      "body": "No todos los carbohidratos se comportan igual: el pan blanco, el arroz refinado y la pasta se digieren rápido y elevan la glucosa con velocidad, lo que puede favorecer la retención de líquidos e inflamación en algunas personas. Reducir su porción en la cena — cuando el cuerpo los necesita menos para energía — y darle más espacio a vegetales y proteína es un ajuste simple con efecto real en cómo te sientes al día siguiente."
+    },
+    "movement": { "title": "Jumping jacks + abdominales", "body": "3 series de 30 repeticiones seguidas de una serie de abdominales — eleva el ritmo cardíaco antes de tonificar el core." },
+    "nutrition": { "title": "Menos carbohidrato en la cena", "body": "Reduce la porción de pan, arroz o pasta en la cena de hoy y da más espacio a vegetales y proteína." },
+    "hydration": { "title": "Antes de cada comida principal", "body": "Un vaso al despertar y otro antes de cada comida principal — un ritmo que ya empieza a sentirse natural." },
+    "todayTarget": "Camina 10 minutos después del almuerzo.",
+    "advice": "Una caminata corta después de comer ayuda a la digestión más de lo que parece — pruébalo hoy y observa cómo te sientes.",
+    "badges": { "difficulty": "Media", "time": "20 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Cómo dormí anoche, comparado con el resto de la semana?",
+    "photoDescription": "Plato de cena con vegetales asados y una porción pequeña de proteína, luz cálida de noche, velas encendidas al fondo desenfocado."
+  },
+  {
+    "day": 12, "week": 2, "layoutVariant": "b", "isMilestone": false,
+    "title": "Espacio para reparar",
+    "objective": "Dar espacio a tu cuerpo para reparar y estirar.",
+    "quote": "El movimiento suave también transforma.",
+    "microlearning": {
+      "heading": "Por qué la intensidad constante no es la meta",
+      "body": "Alternar días de mayor y menor intensidad no es una pausa del protocolo: es parte de él. El cuerpo consolida fuerza y disminuye inflamación en los momentos de menor exigencia, no solo en el esfuerzo. Un día suave, bien aprovechado, rinde tanto como un día intenso mal recuperado."
+    },
+    "movement": { "title": "Yoga o pilates suave", "body": "20 minutos enfocados en zona media y movilidad de cadera — ideal para un día de menor intensidad." },
+    "nutrition": { "title": "Mitad del plato en vegetales", "body": "Aumenta la cantidad de verduras en tu plato principal de hoy — apunta a que ocupen al menos la mitad." },
+    "hydration": { "title": "Repartida, como siempre", "body": "Sigue distribuyendo tu hidratación a lo largo del día en vez de concentrarla de una sola vez." },
+    "todayTarget": "No comas 2 horas antes de dormir.",
+    "advice": "Si el hambre llega tarde, un té sin azúcar suele ser suficiente — dale la oportunidad antes de recurrir a comida.",
+    "badges": { "difficulty": "Media", "time": "20 min", "priority": "Media" },
+    "reflectionQuestion": "¿Qué se siente distinto en mi cuerpo en un día más suave como hoy?",
+    "photoDescription": "Esterilla de yoga extendida sobre un piso de madera junto a una ventana con luz de atardecer, planta verde al costado."
+  },
+  {
+    "day": 13, "week": 2, "layoutVariant": "c", "isMilestone": false,
+    "title": "Notar los primeros cambios",
+    "objective": "Notar los primeros cambios reales de esta semana.",
+    "quote": "Compara con el día 7, no con la perfección.",
+    "microlearning": {
+      "heading": "Por qué comparar con la perfección te sabotea",
+      "body": "Comparar tu progreso con un ideal abstracto casi siempre genera frustración, porque el ideal no tiene una línea de partida real. Comparar con tu propio día 7, en cambio, te muestra un cambio genuino y medible. El progreso sostenible se mide contra uno mismo, no contra una imagen externa."
+    },
+    "movement": { "title": "Trote suave, ritmo conversacional", "body": "20 minutos a un ritmo en el que puedas hablar sin quedarte sin aire — la señal de que estás en la zona correcta." },
+    "nutrition": { "title": "Agua con pepino y menta", "body": "Bébela a lo largo del día: hidratación con un extra refrescante y natural que además invita a beber más." },
+    "hydration": { "title": "Botella siempre contigo", "body": "Reutilizable, visible, como recordatorio constante — ya forma parte de tu rutina." },
+    "todayTarget": "Compara tus medidas con el día 7.",
+    "advice": "Anota el número, pero anota también cómo te sientes con la ropa — ambas son evidencia real de cambio.",
+    "badges": { "difficulty": "Media", "time": "20 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Qué mejoró esta semana que no esperaba notar?",
+    "photoDescription": "Cinta métrica enrollada con delicadeza sobre una mesa de madera clara, junto a un cuaderno abierto con anotaciones a mano."
+  },
+  {
+    "day": 14, "week": 2, "layoutVariant": "milestone", "isMilestone": true,
+    "title": "Segunda semana consolidada",
+    "objective": "Cerrar la segunda semana con una reflexión honesta.",
+    "quote": "¿Qué mejoró? Anótalo — lo vas a necesitar en la semana 3.",
+    "microlearning": {
+      "heading": "La semana en la que el hábito empieza a ser automático",
+      "body": "Alrededor de la segunda semana, muchas de las decisiones que al principio exigían esfuerzo consciente —elegir agua en vez de gaseosa, caminar en vez de quedarte quieta— empiezan a requerir menos negociación interna. Eso no es casualidad: es la repetición consistente haciendo su trabajo. La semana 3 se construye sobre esta base."
+    },
+    "movement": { "title": "Descanso activo consciente", "body": "Camina o estírate con calma, sin exigencia — hoy el cuerpo consolida lo trabajado en la semana." },
+    "nutrition": { "title": "Semillas de lino molidas", "body": "Agrega una cucharada a alguna comida — aportan fibra y ayudan a la digestión." },
+    "hydration": { "title": "Adelantarte a la sed", "body": "Antes de sentir sed, ya deberías haber bebido agua — no esperes la señal del cuerpo." },
+    "todayTarget": "Reflexiona: ¿qué mejoró esta semana?",
+    "advice": "Escribe tu respuesta en el diario de la semana — te va a servir como recordatorio en los días más difíciles de la semana 3.",
+    "badges": { "difficulty": "Recuperación", "time": "20 min", "priority": "Media" },
+    "reflectionQuestion": "¿Qué hábito de esta semana quiero llevar conmigo después del día 21?",
+    "photoDescription": "Diario abierto con escritura a mano junto a una taza de infusión, luz de atardecer entrando por una ventana, tonos cálidos."
+  },
+  {
+    "day": 15, "week": 3, "layoutVariant": "a", "isMilestone": false,
+    "title": "Soltar lo que no sirve",
+    "objective": "Eliminar lo que ya no te sirve.",
+    "quote": "Soltar hábitos viejos también es progreso.",
+    "microlearning": {
+      "heading": "Alcohol, retención y calidad del sueño",
+      "body": "El alcohol afecta la hinchazón abdominal por dos vías: favorece la retención de líquidos y reduce la calidad del sueño profundo, justo la fase en la que el cuerpo repara tejidos y regula hormonas. Eliminarlo por un día no es una restricción moral — es darle a tu cuerpo un descanso metabólico real."
+    },
+    "movement": { "title": "Hipopresivo avanzado", "body": "15 minutos combinando respiración y contracción profunda del abdomen, en series de 30-40 segundos." },
+    "nutrition": { "title": "Sin alcohol hoy", "body": "Elimínalo por completo — reduce la retención de líquidos y mejora la calidad del sueño de esta noche." },
+    "hydration": { "title": "Visible y constante", "body": "Mantén tu botella a la vista y bebe con regularidad a lo largo del día." },
+    "todayTarget": "Anota tu estado de ánimo hoy.",
+    "advice": "Si sales a comer, elige agua con limón como acompañamiento — el ritual social se mantiene, el efecto cambia.",
+    "badges": { "difficulty": "Media-Alta", "time": "15 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Qué hábito de la semana 1 ya no necesito recordar conscientemente?",
+    "photoDescription": "Vaso de agua con rodajas de limón sobre una mesa exterior al atardecer, luz dorada, ambiente sereno y natural."
+  },
+  {
+    "day": 16, "week": 3, "layoutVariant": "b", "isMilestone": false,
+    "title": "La ventana de descanso digestivo",
+    "objective": "Sostener el ayuno nocturno con disciplina amable.",
+    "quote": "No es restricción, es organización de tu ventana de comidas.",
+    "microlearning": {
+      "heading": "12 horas de descanso digestivo",
+      "body": "El sistema digestivo, como cualquier otro sistema del cuerpo, se beneficia de una ventana de descanso. Cerrar las comidas 12 horas antes del desayuno del día siguiente le da tiempo a tu digestión para completar su trabajo sin interrupciones, lo que suele traducirse en menos hinchazón matutina y mejor calidad de sueño."
+    },
+    "movement": { "title": "Caminata intensa", "body": "35 minutos, el entrenamiento cardiovascular más largo del protocolo — ritmo firme pero sostenible." },
+    "nutrition": { "title": "Cierra tu ventana 12h antes", "body": "Por ejemplo, última comida a las 19h si desayunas a las 7h — dale descanso a tu digestión." },
+    "hydration": { "title": "Ritmo ya instalado", "body": "Un vaso al despertar y otro antes de cada comida principal, como ya es tu costumbre." },
+    "todayTarget": "Prepara tus comidas del día siguiente.",
+    "advice": "Organizar la comida de mañana hoy reduce las decisiones impulsivas de último minuto — el ambiente vuelve a hacer el trabajo por ti.",
+    "badges": { "difficulty": "Media-Alta", "time": "35 min", "priority": "Media" },
+    "reflectionQuestion": "¿Cómo se siente mi digestión en las mañanas desde que empecé el protocolo?",
+    "photoDescription": "Contenedores de vidrio con comida preparada y organizada, sobre una encimera de cocina clara, luz natural de tarde."
+  },
+  {
+    "day": 17, "week": 3, "layoutVariant": "c", "isMilestone": false,
+    "title": "El cuerpo cambia antes que la mente",
+    "objective": "Registrar tu progreso en una foto.",
+    "quote": "Tu cuerpo cambia antes de que tu mente lo note.",
+    "microlearning": {
+      "heading": "Por qué una foto dice más que la báscula",
+      "body": "El peso corporal fluctúa por agua, digestión y ciclo hormonal — no siempre refleja el cambio real. Una fotografía, tomada en las mismas condiciones que la del día 1, captura composición corporal, postura y hasta la forma en que llevas tu propio cuerpo. Es, probablemente, la métrica más honesta de todo el protocolo."
+    },
+    "movement": { "title": "Sentadillas + plancha combinadas", "body": "3 series alternando 12 sentadillas con 20 segundos de plancha, sin pausa entre ejercicios." },
+    "nutrition": { "title": "Proteína magra en almuerzo y cena", "body": "Pollo, pescado o claras de huevo hoy, para sostener la saciedad en las dos comidas principales." },
+    "hydration": { "title": "Repartida como cada semana", "body": "Distribuye tu hidratación a lo largo del día en vez de concentrarla de una sola vez." },
+    "todayTarget": "Toma una foto de tu progreso.",
+    "advice": "Usa la misma luz, ropa y postura que en tu primera foto — así la comparación es real, no una impresión.",
+    "badges": { "difficulty": "Media-Alta", "time": "25 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Qué noto en esta foto que la báscula no me contaría?",
+    "photoDescription": "Espejo de cuerpo entero en una habitación luminosa y minimalista, luz suave de mañana, ambiente cálido y sin artificios."
+  },
+  {
+    "day": 18, "week": 3, "layoutVariant": "a", "isMilestone": false,
+    "title": "Celebrar distinto",
+    "objective": "Celebrar sin usar comida como premio.",
+    "quote": "Aprender a celebrarte de otra forma es parte del protocolo.",
+    "microlearning": {
+      "heading": "Dopamina sin depender de la comida",
+      "body": "Usar comida como recompensa es un hábito aprendido, no una necesidad biológica — y la dopamina, la señal cerebral de placer y logro, responde igual de bien a otras fuentes: música, movimiento, un baño largo, tiempo con alguien querido. Practicar una recompensa no alimentaria hoy entrena a tu cerebro a ampliar su repertorio de placer."
+    },
+    "movement": { "title": "Baile libre", "body": "20 minutos con música que te guste, sin coreografía — el objetivo es disfrutar el movimiento, no seguir pasos." },
+    "nutrition": { "title": "Agua con limón, 3 veces al día", "body": "Mañana, tarde y noche — un hábito simple de hidratación con un toque cítrico." },
+    "hydration": { "title": "Botella reutilizable siempre contigo", "body": "El recordatorio visual sigue siendo tu mejor herramienta." },
+    "todayTarget": "Date un premio no alimentario.",
+    "advice": "Piensa en algo que disfrutes de verdad y hazlo hoy, sin culpa — el descanso también se celebra.",
+    "badges": { "difficulty": "Media-Alta", "time": "20 min", "priority": "Media" },
+    "reflectionQuestion": "¿Qué premio no alimentario elegí hoy y cómo me hizo sentir?",
+    "photoDescription": "Persona bailando descalza en una sala luminosa, movimiento capturado con suavidad, tonos cálidos y naturales."
+  },
+  {
+    "day": 19, "week": 3, "layoutVariant": "b", "isMilestone": false,
+    "title": "Dormir para recuperar",
+    "objective": "Priorizar el sueño como parte de la recuperación.",
+    "quote": "Dormir temprano hoy es entrenar mejor mañana.",
+    "microlearning": {
+      "heading": "Lo que repara tu cuerpo mientras duermes",
+      "body": "Durante el sueño profundo el cuerpo libera hormona de crecimiento, repara tejido muscular y regula las hormonas del apetito (leptina y grelina). Dormir menos de lo necesario no solo afecta tu energía: también aumenta el antojo de azúcar al día siguiente. A esta altura del protocolo, el descanso es tan parte del entrenamiento como el movimiento."
+    },
+    "movement": { "title": "Trote o bicicleta moderada", "body": "25 minutos a ritmo moderado — un movimiento cardiovascular sostenido para cerrar bien la semana." },
+    "nutrition": { "title": "Sin edulcorantes artificiales", "body": "Elimínalos de bebidas y alimentos hoy — dale a tu paladar un descanso del sabor ultra-dulce." },
+    "hydration": { "title": "Adelántate a la sed", "body": "Antes de sentir sed, ya deberías haber bebido agua — no esperes la señal del cuerpo." },
+    "todayTarget": "Duerme temprano: prioriza tu recuperación.",
+    "advice": "Adelanta tu rutina nocturna 30 minutos hoy — el efecto se siente más en cómo despiertas que en cómo te acuestas.",
+    "badges": { "difficulty": "Media-Alta", "time": "25 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Cómo cambió mi energía matutina desde que empecé a cuidar mi sueño?",
+    "photoDescription": "Cama con ropa de cama en tonos crudos y verdes, luz muy tenue de anochecer entrando por una cortina semiabierta."
+  },
+  {
+    "day": 20, "week": 3, "layoutVariant": "c", "isMilestone": false,
+    "title": "Dar el máximo con calma",
+    "objective": "Dar el máximo en tu penúltimo día.",
+    "quote": "Ya casi llegas — no aflojes ahora.",
+    "microlearning": {
+      "heading": "Alimentación antiinflamatoria, en una sola imagen",
+      "body": "Si tuvieras que resumir todo el protocolo en un plato, sería este: vegetales variados, proteína magra, grasas buenas (palta, aceite de oliva, frutos secos) y agua suficiente. No es una fórmula nueva — es la síntesis de los últimos 19 días. Hoy la practicas de forma completa, de principio a fin."
+    },
+    "movement": { "title": "Abdominales completos", "body": "4 series hasta el límite cómodo de repeticiones, priorizando la técnica sobre la cantidad." },
+    "nutrition": { "title": "Día antiinflamatorio completo", "body": "Vegetales, proteína magra, grasas buenas (palta, aceite de oliva, frutos secos) y agua — todo el día." },
+    "hydration": { "title": "Visible y constante", "body": "Mantén tu botella a la vista y bebe con regularidad a lo largo del día." },
+    "todayTarget": "Bebe té verde antes del ejercicio.",
+    "advice": "Planifica tus tres comidas de hoy desde la mañana — con un plan claro, sostener el día se vuelve mucho más simple.",
+    "badges": { "difficulty": "Media-Alta", "time": "25 min", "priority": "Media" },
+    "reflectionQuestion": "¿Qué de todo lo aprendido estas 3 semanas ya se siente automático?",
+    "photoDescription": "Plato completo con vegetales de colores variados, palta, frutos secos y una porción de proteína, luz natural cenital, composición generosa."
+  },
+  {
+    "day": 21, "week": 3, "layoutVariant": "milestone", "isMilestone": true,
+    "title": "Llegaste",
+    "objective": "Cerrar tu protocolo y medir tu transformación real.",
+    "quote": "Llegaste. Ahora toca ver, con números, todo lo que sostuviste.",
+    "microlearning": {
+      "heading": "Lo que realmente cambiaste en 21 días",
+      "body": "El número en la cinta métrica es real, pero no es lo único que cambió. Sostuviste una decisión todos los días durante tres semanas, incluso cuando no tenías ganas. Ese tipo de constancia es una habilidad — y ya la practicaste lo suficiente como para que se vuelva parte de quién eres, no solo algo que hiciste una vez."
+    },
+    "movement": { "title": "Caminata de celebración", "body": "40 minutos — el cierre simbólico de tu protocolo, en el lugar y al ritmo que prefieras." },
+    "nutrition": { "title": "Comida de celebración, sin culpa", "body": "Elige algo que te guste de verdad y cómelo con calma y presencia — te lo ganaste." },
+    "hydration": { "title": "Como cada día de estas 3 semanas", "body": "Un vaso al despertar y otro antes de cada comida principal." },
+    "todayTarget": "¡Toma tus medidas finales y compara!",
+    "advice": "Antes de comparar números, relee tu carta del día 1 — la vas a leer distinto ahora.",
+    "badges": { "difficulty": "Recuperación", "time": "40 min", "priority": "Alta" },
+    "reflectionQuestion": "¿Quién soy hoy que no era el día 1?",
+    "photoDescription": "Amanecer visto desde un sendero abierto, figura caminando de espaldas hacia la luz, tonos verdes y dorados, sensación de apertura y logro."
+  }
+]

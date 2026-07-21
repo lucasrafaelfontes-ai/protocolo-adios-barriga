@@ -1,0 +1,62 @@
+/* Design tokens — ver docs/IDENTIDADE_VISUAL.md */
+:root {
+  /* Cor */
+  --color-cream: #F7F3E9;
+  --color-white: #FFFFFF;
+  --color-sage: #9CAE8C;
+  --color-sage-light: #C9D4BE;
+  --color-sage-deep: #5E7350;
+  --color-forest: #2B3527;
+  --color-stone: #E7E2D3;
+  --color-ink: #2A281F;
+  --color-ink-soft: #6B6858;
+  --color-coral: #D97757;
+
+  /* Acento de semana (redefinido por .week--1/2/3) */
+  --color-week-accent: var(--color-sage);
+  --color-week-accent-deep: var(--color-sage-deep);
+
+  /* Tipografia */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-text: 'Public Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+
+  --fs-display: 3.4rem;
+  --fs-h1: 2.1rem;
+  --fs-h2: 1.4rem;
+  --fs-h3: 1.1rem;
+  --fs-quote: 1.25rem;
+  --fs-body: 1rem;
+  --fs-small: 0.85rem;
+  --fs-micro: 0.72rem;
+
+  --lh-display: 1.05;
+  --lh-heading: 1.2;
+  --lh-body: 1.6;
+
+  /* Espaçamento (base 4px) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-24: 96px;
+
+  /* Página impressa */
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --page-margin: 20mm;
+
+  /* Bordas e sombras */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+  --shadow-card: 0 1px 2px rgba(43, 53, 39, 0.06), 0 4px 16px rgba(43, 53, 39, 0.05);
+  --border-hairline: 1px solid var(--color-stone);
+}
+
+.week--1 { --color-week-accent: var(--color-sage); --color-week-accent-deep: var(--color-sage-deep); }
+.week--2 { --color-week-accent: var(--color-sage-deep); --color-week-accent-deep: #4A5D3F; }
+.week--3 { --color-week-accent: var(--color-forest); --color-week-accent-deep: #1C2419; }

@@ -1,0 +1,146 @@
+/* Layout de pantalla — la vista impresa vive en print.css */
+
+body { padding: var(--sp-12) 0; }
+
+.book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-12);
+}
+
+.page {
+  width: var(--page-width);
+  min-height: var(--page-height);
+  background: var(--color-cream);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.page-inner {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: var(--page-margin);
+  gap: var(--sp-6);
+}
+.page-body { display: flex; flex-direction: column; gap: var(--sp-6); flex: 1; min-height: 0; }
+
+.print-button {
+  position: fixed;
+  top: var(--sp-4); right: var(--sp-4);
+  z-index: 10;
+  background: var(--color-forest);
+  color: var(--color-cream);
+  font-family: var(--font-text);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  text-decoration: none;
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+/* ---------- Portada ---------- */
+.page--cover .page-inner { padding: var(--sp-12); }
+.cover { display: flex; flex-direction: column; flex: 1; min-height: 0; gap: var(--sp-6); }
+.cover__top { display: flex; justify-content: center; }
+.cover__photo { flex: 1; min-height: 200px; display: flex; }
+.cover__photo .photo-placeholder { flex: 1; }
+.cover__title { text-align: center; }
+.cover__brand { font-size: var(--fs-display); line-height: var(--lh-display); font-weight: 500; }
+.cover__brand em { font-style: italic; color: var(--color-sage-deep); }
+.cover__brand sup { font-size: 1rem; color: var(--color-sage-deep); }
+.cover__subtitle { font-family: var(--font-text); text-transform: uppercase; letter-spacing: 0.12em; font-size: var(--fs-small); color: var(--color-forest); margin-top: var(--sp-2); }
+.cover__tagline { max-width: 32ch; margin: var(--sp-4) auto 0; color: var(--color-ink-soft); }
+.cover__features { display: flex; justify-content: center; gap: var(--sp-6); flex-wrap: wrap; list-style: none; padding: 0; }
+.cover__features li { font-size: var(--fs-micro); text-transform: uppercase; letter-spacing: 0.08em; border-top: 2px solid var(--color-sage); padding-top: var(--sp-2); }
+.cover__bottom { text-align: center; font-size: var(--fs-micro); letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-ink-soft); }
+
+/* ---------- Índice ---------- */
+.toc-list { display: flex; flex-direction: column; gap: var(--sp-4); }
+.toc-list__item { display: flex; align-items: baseline; gap: var(--sp-2); font-family: var(--font-display); color: var(--color-forest); }
+.toc-list__dots { flex: 1; border-bottom: 1px dotted var(--color-stone); height: 0.6em; }
+
+/* ---------- Pillar grid variantes ---------- */
+.pillar-grid--4 { grid-template-columns: repeat(4, 1fr); }
+.pillar-grid--stack { display: flex; flex-direction: column; gap: var(--sp-6); }
+
+/* ---------- Qué esperar ---------- */
+.week-overview { display: flex; flex-direction: column; gap: var(--sp-6); }
+.week-overview__item { display: flex; gap: var(--sp-6); align-items: flex-start; }
+.chapter-mark--small { font-size: 2.2rem; opacity: 0.5; }
+.editorial-quote--center { text-align: center; border-left: none; padding-left: 0; }
+
+/* ---------- FAQ ---------- */
+.faq { display: flex; flex-direction: column; gap: var(--sp-4); }
+.faq__item { display: flex; flex-direction: column; gap: 2px; }
+
+/* ---------- Evaluación ---------- */
+.assessment-goal { display: flex; flex-direction: column; gap: var(--sp-3); }
+
+/* ---------- Capítulo ---------- */
+.page--chapter .page-body { justify-content: center; }
+.chapter-opener { display: flex; flex-direction: column; gap: var(--sp-4); text-align: left; }
+.chapter-opener .photo-placeholder { min-height: 260px; }
+.chapter-mark--day { font-size: 2.6rem; color: var(--color-week-accent, var(--color-sage)); }
+
+/* ---------- Día ---------- */
+.day-header { display: flex; gap: var(--sp-6); align-items: flex-start; }
+.day-objective { font-family: var(--font-text); font-weight: 600; color: var(--color-forest); }
+.day-objective--center { text-align: center; }
+.tracker-row--3 { grid-template-columns: repeat(3, 1fr); }
+.day-trackers { display: flex; flex-direction: column; gap: var(--sp-4); margin-top: auto; }
+.milestone-day { text-align: center; display: flex; flex-direction: column; gap: var(--sp-3); align-items: center; }
+.milestone-day .photo-placeholder { width: 100%; min-height: 130px; }
+.pillar-compact-row { display: flex; justify-content: space-between; gap: var(--sp-4); border-top: var(--border-hairline); border-bottom: var(--border-hairline); padding: var(--sp-3) 0; }
+.pillar-compact { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-small); font-weight: 600; color: var(--color-forest); }
+.pillar-compact__icon { width: 18px; height: 18px; color: var(--color-sage-deep); flex: none; }
+
+/* Compresión general de las páginas de día para asegurar 1 página física por día */
+.page--day .page-body { gap: 13px; }
+.page--day .pillar-grid,
+.page--day .day-grid--b,
+.page--day .day-grid--c { gap: var(--sp-4); }
+.page--day .callout { padding: var(--sp-3) var(--sp-5, 20px); gap: var(--sp-3); }
+.page--day .pillar__body,
+.page--day .callout p { font-size: 0.92rem; line-height: 1.45; }
+.page--day .editorial-quote { font-size: 1.08rem; padding-left: var(--sp-4); }
+.page--day h3 { font-size: 0.98rem; }
+.page--day .day-header { gap: var(--sp-4); }
+.page--day .day-trackers { gap: var(--sp-3); }
+.page--day .today-target { padding: var(--sp-3) var(--sp-5, 20px); }
+.page--day .badge-row { margin-top: -4px; }
+
+/* ---------- Cierre de semana / Workbook ---------- */
+.journal { display: flex; flex-direction: column; gap: var(--sp-4); }
+.journal__q { display: flex; flex-direction: column; gap: var(--sp-2); }
+.step-list { display: flex; flex-direction: column; gap: var(--sp-4); }
+.step-list__item { display: flex; gap: var(--sp-3); align-items: flex-start; }
+.step-list__item > div { display: flex; flex-direction: column; gap: 4px; }
+.letter { display: flex; flex-direction: column; gap: var(--sp-6); }
+.letter__salutation, .letter__closing { font-family: var(--font-display); font-style: italic; font-size: var(--fs-quote); }
+.letter__lines { flex: 1; }
+
+/* ---------- Halfway ---------- */
+.page--halfway .page-body { justify-content: center; align-items: center; text-align: center; }
+.halfway { display: flex; flex-direction: column; gap: var(--sp-8); align-items: center; }
+.halfway .photo-placeholder { width: 100%; min-height: 320px; }
+
+/* ---------- Calendario ---------- */
+.calendar-grid { margin-top: var(--sp-4); }
+
+/* ---------- Certificado ---------- */
+.page--certificate .page-body { justify-content: center; }
+
+/* ---------- Hábitos / mensaje final ---------- */
+.habit-grid, .achievement-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-8); }
+.closing-line { text-align: center; margin-top: var(--sp-8); }
+
+/* ---------- Contraportada ---------- */
+.page--back-cover .page-body { justify-content: center; align-items: center; text-align: center; gap: var(--sp-8); }
+.back-cover { display: flex; flex-direction: column; gap: var(--sp-6); align-items: center; }
+.back-cover__about { max-width: 42ch; }
+.back-cover__copyright { font-size: var(--fs-micro); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-ink-soft); }

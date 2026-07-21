@@ -1,0 +1,2943 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocolo Adiós Barriga® — Método Integral de 21 Días</title>
+<meta name="description" content="Edición premium del Protocolo Adiós Barriga: un método integral de 21 días para desinflamar, construir hábitos y sostener bienestar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Design tokens — ver docs/IDENTIDADE_VISUAL.md */
+:root {
+  /* Cor */
+  --color-cream: #F7F3E9;
+  --color-white: #FFFFFF;
+  --color-sage: #9CAE8C;
+  --color-sage-light: #C9D4BE;
+  --color-sage-deep: #5E7350;
+  --color-forest: #2B3527;
+  --color-stone: #E7E2D3;
+  --color-ink: #2A281F;
+  --color-ink-soft: #6B6858;
+  --color-coral: #D97757;
+
+  /* Acento de semana (redefinido por .week--1/2/3) */
+  --color-week-accent: var(--color-sage);
+  --color-week-accent-deep: var(--color-sage-deep);
+
+  /* Tipografia */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-text: 'Public Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+
+  --fs-display: 3.4rem;
+  --fs-h1: 2.1rem;
+  --fs-h2: 1.4rem;
+  --fs-h3: 1.1rem;
+  --fs-quote: 1.25rem;
+  --fs-body: 1rem;
+  --fs-small: 0.85rem;
+  --fs-micro: 0.72rem;
+
+  --lh-display: 1.05;
+  --lh-heading: 1.2;
+  --lh-body: 1.6;
+
+  /* Espaçamento (base 4px) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-24: 96px;
+
+  /* Página impressa */
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --page-margin: 20mm;
+
+  /* Bordas e sombras */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+  --shadow-card: 0 1px 2px rgba(43, 53, 39, 0.06), 0 4px 16px rgba(43, 53, 39, 0.05);
+  --border-hairline: 1px solid var(--color-stone);
+}
+
+.week--1 { --color-week-accent: var(--color-sage); --color-week-accent-deep: var(--color-sage-deep); }
+.week--2 { --color-week-accent: var(--color-sage-deep); --color-week-accent-deep: #4A5D3F; }
+.week--3 { --color-week-accent: var(--color-forest); --color-week-accent-deep: #1C2419; }
+
+
+/* Reset e fundamentos */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-text);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink);
+  background: var(--color-stone);
+}
+
+h1, h2, h3, blockquote, p, ul, ol, dl, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, svg { max-width: 100%; display: block; }
+a { color: inherit; }
+
+h1, .h1 { font-family: var(--font-display); font-size: var(--fs-h1); line-height: var(--lh-heading); font-weight: 600; color: var(--color-forest); }
+h2, .h2 { font-family: var(--font-display); font-size: var(--fs-h2); line-height: var(--lh-heading); font-weight: 600; color: var(--color-forest); }
+h3, .h3 { font-family: var(--font-text); font-size: var(--fs-h3); font-weight: 700; letter-spacing: 0.02em; color: var(--color-forest); }
+
+.eyebrow {
+  font-family: var(--font-text);
+  font-size: var(--fs-micro);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-sage-deep);
+}
+
+blockquote.editorial-quote {
+  font-family: var(--font-display);
+  font-size: var(--fs-quote);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--color-forest);
+  border-left: 3px solid var(--color-week-accent, var(--color-sage));
+  padding-left: var(--sp-6);
+}
+
+.text-soft { color: var(--color-ink-soft); }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0; padding: 0; margin: -1px;
+}
+
+
+/* Biblioteca de componentes — ver docs/IDENTIDADE_VISUAL.md */
+
+/* ---------- Cabeçalho/rodapé de página ---------- */
+.page-kicker {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: var(--sp-3);
+  border-bottom: var(--border-hairline);
+  margin-bottom: var(--sp-8);
+}
+.page-kicker .eyebrow { color: var(--color-week-accent-deep, var(--color-sage-deep)); }
+
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--sp-3);
+  border-top: var(--border-hairline);
+  margin-top: auto;
+  font-size: var(--fs-micro);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+}
+
+/* ---------- Cartão base ---------- */
+.card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: var(--sp-6);
+  box-shadow: var(--shadow-card);
+}
+.card--outline {
+  background: transparent;
+  border: 1px solid var(--color-stone);
+  box-shadow: none;
+}
+
+/* ---------- Callout ---------- */
+.callout {
+  display: flex;
+  gap: var(--sp-4);
+  align-items: flex-start;
+  background: var(--color-cream);
+  border-left: 3px solid var(--color-week-accent, var(--color-coral));
+  border-radius: var(--radius-sm);
+  padding: var(--sp-4) var(--sp-6);
+}
+.callout__icon { flex: none; width: 22px; height: 22px; color: var(--color-week-accent-deep, var(--color-sage-deep)); }
+.callout--gold { border-left-color: var(--color-coral); }
+
+/* ---------- Selo trio: dificultad · tiempo · prioridad ---------- */
+.badge-row { display: flex; gap: var(--sp-6); flex-wrap: wrap; }
+.badge {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.badge .badge__label { font-size: var(--fs-micro); text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-ink-soft); }
+.badge .badge__value { font-family: var(--font-display); font-size: 1rem; color: var(--color-forest); font-weight: 600; }
+
+/* ---------- Checklist ---------- */
+.checklist { display: flex; flex-direction: column; gap: var(--sp-3); }
+.checklist__item { display: flex; align-items: flex-start; gap: var(--sp-3); }
+.checklist__box {
+  flex: none;
+  width: 18px; height: 18px;
+  border: 1.5px solid var(--color-sage-deep);
+  border-radius: 5px;
+  margin-top: 2px;
+  cursor: pointer;
+  position: relative;
+}
+.checklist__box.is-checked { background: var(--color-sage-deep); }
+.checklist__box.is-checked::after {
+  content: "";
+  position: absolute; left: 5px; top: 1px;
+  width: 5px; height: 9px;
+  border: solid var(--color-cream);
+  border-width: 0 2px 2px 0;
+  transform: rotate(40deg);
+}
+.water-tracker__glass, .scale-tracker__dot { cursor: pointer; }
+.checklist__text { color: var(--color-ink); }
+
+/* ---------- Trio de pilares (E · A · C) ---------- */
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-6);
+}
+.pillar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding-top: var(--sp-3);
+  border-top: 2px solid var(--color-week-accent, var(--color-sage));
+}
+.pillar__icon { width: 26px; height: 26px; color: var(--color-week-accent-deep, var(--color-sage-deep)); margin-bottom: var(--sp-1); }
+.pillar__title { font-family: var(--font-text); font-weight: 700; font-size: var(--fs-small); text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-forest); }
+.pillar__body { font-size: var(--fs-small); color: var(--color-ink-soft); }
+
+/* ---------- Meta do dia (tarea destacada) ---------- */
+.today-target {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  background: var(--color-forest);
+  color: var(--color-cream);
+  border-radius: var(--radius-md);
+  padding: var(--sp-4) var(--sp-6);
+}
+.today-target__icon { width: 20px; height: 20px; flex: none; color: var(--color-sage-light); }
+.today-target__text { font-family: var(--font-display); font-style: italic; font-size: 1.05rem; }
+
+/* ---------- Trackers ---------- */
+.tracker-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-6);
+}
+.tracker { display: flex; flex-direction: column; gap: var(--sp-2); }
+.tracker__label { font-size: var(--fs-micro); text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-ink-soft); }
+
+.water-tracker { display: flex; gap: var(--sp-2); }
+.water-tracker__glass {
+  width: 22px; height: 28px;
+  border: 1.5px solid var(--color-sage-deep);
+  border-radius: 0 0 6px 6px;
+  background: transparent;
+}
+.water-tracker__glass.is-filled { background: var(--color-sage-light); }
+
+.scale-tracker { display: flex; gap: var(--sp-2); }
+.scale-tracker__dot {
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-sage-deep);
+}
+.scale-tracker__dot.is-active { background: var(--color-week-accent, var(--color-sage-deep)); }
+
+.field-line {
+  border: none;
+  border-bottom: 1px solid var(--color-stone);
+  min-height: 1.4em;
+  width: 100%;
+}
+.field-inline { display: flex; align-items: baseline; gap: var(--sp-2); }
+.field-inline .field-line { flex: 1; }
+
+/* ---------- Diário / nota livre ---------- */
+.journal-lines { display: flex; flex-direction: column; gap: var(--sp-5, 20px); }
+.journal-lines .field-line { min-height: 1.8em; }
+
+/* ---------- Tabela de medidas ---------- */
+.measure-table { width: 100%; border-collapse: collapse; }
+.measure-table th, .measure-table td {
+  text-align: left;
+  padding: var(--sp-3) var(--sp-2);
+  border-bottom: var(--border-hairline);
+  font-size: var(--fs-small);
+}
+.measure-table th { text-transform: uppercase; letter-spacing: 0.06em; font-size: var(--fs-micro); color: var(--color-ink-soft); font-weight: 600; }
+
+/* ---------- Timeline / calendário semanal ---------- */
+.week-timeline { display: grid; grid-template-columns: repeat(7, 1fr); gap: var(--sp-2); }
+.week-timeline__day {
+  aspect-ratio: 1;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-sage-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--color-forest);
+}
+
+.calendar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-8); }
+.calendar-col { display: flex; flex-direction: column; gap: var(--sp-3); }
+.calendar-col__head { font-family: var(--font-text); font-weight: 700; font-size: var(--fs-small); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-week-accent-deep); }
+.calendar-col__day {
+  display: flex; align-items: center; gap: var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-bottom: 1px solid var(--color-stone);
+}
+.calendar-col__box { width: 16px; height: 16px; border: 1.5px solid var(--color-sage-deep); border-radius: 4px; flex: none; }
+
+/* ---------- Certificado ---------- */
+.certificate {
+  border: 2px solid var(--color-sage);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-16) var(--sp-12);
+  text-align: center;
+  position: relative;
+}
+.certificate::before {
+  content: "";
+  position: absolute; inset: 10px;
+  border: 1px solid var(--color-sage-light);
+  border-radius: calc(var(--radius-lg) - 6px);
+  pointer-events: none;
+}
+.certificate__seal { width: 56px; height: 56px; margin: 0 auto var(--sp-4); color: var(--color-coral); }
+.certificate__title { font-family: var(--font-display); font-size: var(--fs-h1); color: var(--color-forest); }
+.certificate__name-line { margin: var(--sp-8) auto; width: 70%; border-bottom: 1px solid var(--color-ink-soft); min-height: 2em; }
+.certificate__sign-row { display: flex; justify-content: space-between; margin-top: var(--sp-16); font-size: var(--fs-small); color: var(--color-ink-soft); }
+
+/* ---------- Foto editorial (placeholder) ---------- */
+.photo-placeholder {
+  background: linear-gradient(155deg, var(--color-sage-light), var(--color-stone));
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--sp-4);
+  min-height: 240px;
+  position: relative;
+  overflow: hidden;
+}
+.photo-placeholder::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: repeating-linear-gradient(135deg, rgba(43,53,39,0.05) 0 2px, transparent 2px 14px);
+}
+.photo-placeholder__caption {
+  position: relative;
+  font-size: var(--fs-micro);
+  color: var(--color-forest);
+  background: rgba(247,243,233,0.88);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+  max-width: 80%;
+}
+
+/* ---------- Ícone de letra (H·A·M·E·D e afins) ---------- */
+.letter-badge {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-sage-deep);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--color-forest);
+  flex: none;
+}
+
+/* ---------- Chip de capítulo ---------- */
+.chapter-mark {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--color-week-accent, var(--color-sage));
+}
+
+/* ---------- Grade de opções de layout diário ---------- */
+.day-grid--a { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--sp-6); }
+.day-grid--b { display: flex; flex-direction: column; gap: var(--sp-6); }
+.day-grid--c { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--sp-8); }
+
+.step-number {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--color-white);
+  background: var(--color-week-accent-deep, var(--color-sage-deep));
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex: none;
+}
+
+
+/* Layout de pantalla — la vista impresa vive en print.css */
+
+body { padding: var(--sp-12) 0; }
+
+.book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-12);
+}
+
+.page {
+  width: var(--page-width);
+  min-height: var(--page-height);
+  background: var(--color-cream);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.page-inner {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: var(--page-margin);
+  gap: var(--sp-6);
+}
+.page-body { display: flex; flex-direction: column; gap: var(--sp-6); flex: 1; min-height: 0; }
+
+.print-button {
+  position: fixed;
+  top: var(--sp-4); right: var(--sp-4);
+  z-index: 10;
+  background: var(--color-forest);
+  color: var(--color-cream);
+  font-family: var(--font-text);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  text-decoration: none;
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+/* ---------- Portada ---------- */
+.page--cover .page-inner { padding: var(--sp-12); }
+.cover { display: flex; flex-direction: column; flex: 1; min-height: 0; gap: var(--sp-6); }
+.cover__top { display: flex; justify-content: center; }
+.cover__photo { flex: 1; min-height: 200px; display: flex; }
+.cover__photo .photo-placeholder { flex: 1; }
+.cover__title { text-align: center; }
+.cover__brand { font-size: var(--fs-display); line-height: var(--lh-display); font-weight: 500; }
+.cover__brand em { font-style: italic; color: var(--color-sage-deep); }
+.cover__brand sup { font-size: 1rem; color: var(--color-sage-deep); }
+.cover__subtitle { font-family: var(--font-text); text-transform: uppercase; letter-spacing: 0.12em; font-size: var(--fs-small); color: var(--color-forest); margin-top: var(--sp-2); }
+.cover__tagline { max-width: 32ch; margin: var(--sp-4) auto 0; color: var(--color-ink-soft); }
+.cover__features { display: flex; justify-content: center; gap: var(--sp-6); flex-wrap: wrap; list-style: none; padding: 0; }
+.cover__features li { font-size: var(--fs-micro); text-transform: uppercase; letter-spacing: 0.08em; border-top: 2px solid var(--color-sage); padding-top: var(--sp-2); }
+.cover__bottom { text-align: center; font-size: var(--fs-micro); letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-ink-soft); }
+
+/* ---------- Índice ---------- */
+.toc-list { display: flex; flex-direction: column; gap: var(--sp-4); }
+.toc-list__item { display: flex; align-items: baseline; gap: var(--sp-2); font-family: var(--font-display); color: var(--color-forest); }
+.toc-list__dots { flex: 1; border-bottom: 1px dotted var(--color-stone); height: 0.6em; }
+
+/* ---------- Pillar grid variantes ---------- */
+.pillar-grid--4 { grid-template-columns: repeat(4, 1fr); }
+.pillar-grid--stack { display: flex; flex-direction: column; gap: var(--sp-6); }
+
+/* ---------- Qué esperar ---------- */
+.week-overview { display: flex; flex-direction: column; gap: var(--sp-6); }
+.week-overview__item { display: flex; gap: var(--sp-6); align-items: flex-start; }
+.chapter-mark--small { font-size: 2.2rem; opacity: 0.5; }
+.editorial-quote--center { text-align: center; border-left: none; padding-left: 0; }
+
+/* ---------- FAQ ---------- */
+.faq { display: flex; flex-direction: column; gap: var(--sp-4); }
+.faq__item { display: flex; flex-direction: column; gap: 2px; }
+
+/* ---------- Evaluación ---------- */
+.assessment-goal { display: flex; flex-direction: column; gap: var(--sp-3); }
+
+/* ---------- Capítulo ---------- */
+.page--chapter .page-body { justify-content: center; }
+.chapter-opener { display: flex; flex-direction: column; gap: var(--sp-4); text-align: left; }
+.chapter-opener .photo-placeholder { min-height: 260px; }
+.chapter-mark--day { font-size: 2.6rem; color: var(--color-week-accent, var(--color-sage)); }
+
+/* ---------- Día ---------- */
+.day-header { display: flex; gap: var(--sp-6); align-items: flex-start; }
+.day-objective { font-family: var(--font-text); font-weight: 600; color: var(--color-forest); }
+.day-objective--center { text-align: center; }
+.tracker-row--3 { grid-template-columns: repeat(3, 1fr); }
+.day-trackers { display: flex; flex-direction: column; gap: var(--sp-4); margin-top: auto; }
+.milestone-day { text-align: center; display: flex; flex-direction: column; gap: var(--sp-3); align-items: center; }
+.milestone-day .photo-placeholder { width: 100%; min-height: 130px; }
+.pillar-compact-row { display: flex; justify-content: space-between; gap: var(--sp-4); border-top: var(--border-hairline); border-bottom: var(--border-hairline); padding: var(--sp-3) 0; }
+.pillar-compact { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-small); font-weight: 600; color: var(--color-forest); }
+.pillar-compact__icon { width: 18px; height: 18px; color: var(--color-sage-deep); flex: none; }
+
+/* Compresión general de las páginas de día para asegurar 1 página física por día */
+.page--day .page-body { gap: 13px; }
+.page--day .pillar-grid,
+.page--day .day-grid--b,
+.page--day .day-grid--c { gap: var(--sp-4); }
+.page--day .callout { padding: var(--sp-3) var(--sp-5, 20px); gap: var(--sp-3); }
+.page--day .pillar__body,
+.page--day .callout p { font-size: 0.92rem; line-height: 1.45; }
+.page--day .editorial-quote { font-size: 1.08rem; padding-left: var(--sp-4); }
+.page--day h3 { font-size: 0.98rem; }
+.page--day .day-header { gap: var(--sp-4); }
+.page--day .day-trackers { gap: var(--sp-3); }
+.page--day .today-target { padding: var(--sp-3) var(--sp-5, 20px); }
+.page--day .badge-row { margin-top: -4px; }
+
+/* ---------- Cierre de semana / Workbook ---------- */
+.journal { display: flex; flex-direction: column; gap: var(--sp-4); }
+.journal__q { display: flex; flex-direction: column; gap: var(--sp-2); }
+.step-list { display: flex; flex-direction: column; gap: var(--sp-4); }
+.step-list__item { display: flex; gap: var(--sp-3); align-items: flex-start; }
+.step-list__item > div { display: flex; flex-direction: column; gap: 4px; }
+.letter { display: flex; flex-direction: column; gap: var(--sp-6); }
+.letter__salutation, .letter__closing { font-family: var(--font-display); font-style: italic; font-size: var(--fs-quote); }
+.letter__lines { flex: 1; }
+
+/* ---------- Halfway ---------- */
+.page--halfway .page-body { justify-content: center; align-items: center; text-align: center; }
+.halfway { display: flex; flex-direction: column; gap: var(--sp-8); align-items: center; }
+.halfway .photo-placeholder { width: 100%; min-height: 320px; }
+
+/* ---------- Calendario ---------- */
+.calendar-grid { margin-top: var(--sp-4); }
+
+/* ---------- Certificado ---------- */
+.page--certificate .page-body { justify-content: center; }
+
+/* ---------- Hábitos / mensaje final ---------- */
+.habit-grid, .achievement-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-8); }
+.closing-line { text-align: center; margin-top: var(--sp-8); }
+
+/* ---------- Contraportada ---------- */
+.page--back-cover .page-body { justify-content: center; align-items: center; text-align: center; gap: var(--sp-8); }
+.back-cover { display: flex; flex-direction: column; gap: var(--sp-6); align-items: center; }
+.back-cover__about { max-width: 42ch; }
+.back-cover__copyright { font-size: var(--fs-micro); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-ink-soft); }
+
+
+/* Impresión y exportación en PDF — A4, 1 página física por .page */
+
+@media print {
+  @page { size: A4; margin: 0; }
+
+  html, body { background: var(--color-cream); }
+  body { padding: 0; }
+
+  .no-print, .print-button { display: none !important; }
+
+  .book { gap: 0; }
+
+  .page {
+    width: var(--page-width);
+    height: var(--page-height);
+    min-height: 0;
+    box-shadow: none;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  .checklist__box, .water-tracker__glass, .scale-tracker__dot { cursor: default; }
+}
+
+</style>
+</head>
+<body>
+<a href="#indice" class="print-button no-print">Imprimir / exportar en PDF</a>
+<main class="book">
+
+<section class="page  page--cover" id="cover" data-page="">
+  <div class="page-inner">
+    
+    <div class="page-body">
+      
+<div class="cover">
+  <div class="cover__top">
+    <span class="eyebrow">Edición Premium · Guía Práctica</span>
+  </div>
+  <div class="cover__photo">
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Fotografía de portada — Fotografía editorial de portada: una mesa de madera clara con una taza de infusión, un cuaderno cerrado y una planta pequeña, luz de mañana entrando en diagonal, paleta verde sálvia y crema.</span>
+</div></div>
+  <div class="cover__title">
+    <h1 class="cover__brand">Protocolo<br><em>Adiós Barriga</em><sup>®</sup></h1>
+    <p class="cover__subtitle">Método Integral de 21 Días</p>
+    <p class="cover__tagline">Un sistema simple para desinflamar, recuperar constancia y sentirte en control de tu cuerpo.</p>
+  </div>
+  <ul class="cover__features">
+    <li>21 días guiados</li><li>Movimiento · Alimentación · Hábito</li><li>Mide tu progreso real</li>
+  </ul>
+  <div class="cover__bottom">
+    <span>Salud en Equilibrio</span>
+  </div>
+</div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="page  " id="indice" data-page="01">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Índice</span></div>
+    <div class="page-body">
+      
+<h1>Contenido de tu protocolo</h1>
+<ol class="toc-list">
+  <li class="toc-list__item"><span>Bienvenida</span><span class="toc-list__dots"></span><span>02</span></li><li class="toc-list__item"><span>Metodología</span><span class="toc-list__dots"></span><span>03</span></li><li class="toc-list__item"><span>Qué esperar en 21 días</span><span class="toc-list__dots"></span><span>04</span></li><li class="toc-list__item"><span>Checklist de preparación</span><span class="toc-list__dots"></span><span>05</span></li><li class="toc-list__item"><span>Evaluación inicial</span><span class="toc-list__dots"></span><span>06</span></li><li class="toc-list__item"><span>Capítulo 1 — Activación (días 1–7)</span><span class="toc-list__dots"></span><span>07</span></li><li class="toc-list__item"><span>Capítulo 2 — Intensificación (días 8–14)</span><span class="toc-list__dots"></span><span>16</span></li><li class="toc-list__item"><span>Mitad del camino</span><span class="toc-list__dots"></span><span>25</span></li><li class="toc-list__item"><span>Capítulo 3 — Consolidación (días 15–21)</span><span class="toc-list__dots"></span><span>26</span></li><li class="toc-list__item"><span>Calendario visual</span><span class="toc-list__dots"></span><span>35</span></li><li class="toc-list__item"><span>Resultados finales</span><span class="toc-list__dots"></span><span>36</span></li><li class="toc-list__item"><span>Workbook</span><span class="toc-list__dots"></span><span>37</span></li><li class="toc-list__item"><span>Certificado</span><span class="toc-list__dots"></span><span>40</span></li><li class="toc-list__item"><span>Hábitos para mantener</span><span class="toc-list__dots"></span><span>41</span></li>
+</ol>
+    </div>
+    <footer class="page-footer">
+      <span>ÍNDICE</span>
+      <span>01</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="bienvenida" data-page="02">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Bienvenida</span></div>
+    <div class="page-body">
+      
+<h1>Antes de empezar</h1>
+<p>Si llegaste hasta aquí, probablemente conoces bien esa sensación: despertar, vestirte y sentir la barriga marcada. Pasar el día pensándolo. Disimular en las fotos. Sentir la ropa más ajustada al final de la tarde.</p><p>Ese malestar tiene una explicación real, no solo estética: la inflamación abdominal es una de las molestias que más incomoda en el día a día, incluso cuando no es el problema de salud más urgente. Este protocolo fue creado para atender exactamente eso — no con una dieta restrictiva ni una promesa imposible, sino con una rutina simple y diaria, sostenida durante 21 días.</p>
+<blockquote class="editorial-quote">Este protocolo no promete magia. Promete un sistema simple que, seguido con constancia, produce un resultado real y medible en 21 días.</blockquote>
+<div class="pillar-grid pillar-grid--4">
+  
+  <div class="pillar">
+    <span class="letter-badge">21</span>
+    <span class="pillar__title">Días</span>
+    <span class="pillar__body">Un plan estructurado día a día, pensado para resultados reales y sostenibles.</span>
+  </div>
+  <div class="pillar">
+    <span class="letter-badge">1</span>
+    <span class="pillar__title">Ejercicio diario</span>
+    <span class="pillar__body">Un movimiento específico por día para desinflamar y tonificar el abdomen.</span>
+  </div>
+  <div class="pillar">
+    <span class="letter-badge">1</span>
+    <span class="pillar__title">Hábito diario</span>
+    <span class="pillar__body">Un único hábito alimentario antiinflamatorio para adoptar cada día.</span>
+  </div>
+  <div class="pillar">
+    <span class="letter-badge">1</span>
+    <span class="pillar__title">Consejo diario</span>
+    <span class="pillar__body">Un pequeño ajuste de comportamiento que potencia y sostiene los resultados.</span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>BIENVENIDA</span>
+      <span>02</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="metodologia" data-page="03">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Metodología</span></div>
+    <div class="page-body">
+      
+<h1>Cómo funciona tu protocolo</h1>
+<p>Cada día trabaja sobre tres frentes al mismo tiempo. No necesitas hacer nada más que lo que está escrito ahí — el sistema ya fue pensado para ser simple.</p>
+<div class="pillar-grid">
+  
+  <div class="pillar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg>
+    <span class="pillar__title">Ejercicio</span>
+    <span class="pillar__body">Movimiento específico para el abdomen y reducción de inflamación. Corto, efectivo y adaptado a cada etapa del proceso.</span>
+  </div>
+  <div class="pillar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg>
+    <span class="pillar__title">Alimentación</span>
+    <span class="pillar__body">Un único hábito alimentario para adoptar ese día. Sin dietas complicadas — solo un cambio concreto y alcanzable.</span>
+  </div>
+  <div class="pillar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+    <span class="pillar__title">Consejo del día</span>
+    <span class="pillar__body">Un pequeño ajuste de comportamiento que potencia los resultados y construye hábitos duraderos.</span>
+  </div>
+</div>
+<div class="callout callout--gold">
+  <div>
+    <h3>Regla de oro</h3>
+    <p>Marca el día con un check en cuanto lo completes. El acto de marcar activa tu cerebro para continuar. No te saltees días — y si saltas uno, retoma sin culpa al día siguiente. La constancia importa más que la perfección.</p>
+  </div>
+</div>
+<div class="faq">
+  <h2>Preguntas frecuentes</h2>
+  
+  <div class="faq__item">
+    <p class="faq__q">— ¿Puedo hacer el protocolo si tengo una rutina de ejercicio distinta?</p>
+    <p class="faq__a text-soft">Sí. Los ejercicios diarios son un complemento corto — puedes mantener tu rutina actual y sumarlos sin conflicto.</p>
+  </div>
+  <div class="faq__item">
+    <p class="faq__q">— ¿Qué pasa si me salto un día completo?</p>
+    <p class="faq__a text-soft">Retoma al día siguiente en el mismo punto. El protocolo está pensado para adaptarse a tu vida real, no al revés.</p>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>CÓMO USAR</span>
+      <span>03</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="que-esperar" data-page="04">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Antes del día 1</span></div>
+    <div class="page-body">
+      
+<h1>Qué esperar en los próximos 21 días</h1>
+<p>Cada semana de tu protocolo tiene un propósito distinto. Saber qué esperar te ayuda a sostener el proceso incluso en los días en que el progreso no se siente lineal — porque no lo es.</p>
+<div class="week-overview">
+  
+  <div class="week-overview__item">
+    <span class="chapter-mark chapter-mark--small">01</span>
+    <div>
+      <h2>Semana 1 — Activación</h2>
+      <p>Tu punto de partida. El objetivo de estos primeros 7 días es activar el cuerpo, retirar los factores inflamatorios más comunes de tu rutina diaria y construir el hábito de moverte todos los días — sin exigir perfección, solo constancia.</p>
+    </div>
+  </div>
+  <div class="week-overview__item">
+    <span class="chapter-mark chapter-mark--small">02</span>
+    <div>
+      <h2>Semana 2 — Intensificación</h2>
+      <p>Tu cuerpo ya está adaptado a la rutina. Ahora es momento de subir un escalón: más intensidad en el movimiento, nuevos hábitos antiinflamatorios y los primeros cambios visibles en el espejo y en la ropa.</p>
+    </div>
+  </div>
+  <div class="week-overview__item">
+    <span class="chapter-mark chapter-mark--small">03</span>
+    <div>
+      <h2>Semana 3 — Consolidación</h2>
+      <p>La semana decisiva. Tu cuerpo ya está reprogramado y tus hábitos casi automáticos. Ahora se trata de sostener el esfuerzo hasta el día 21, con resultados reales y medibles que vas a poder comparar con tu punto de partida.</p>
+    </div>
+  </div>
+</div>
+<blockquote class="editorial-quote editorial-quote--center">El progreso se construye con pequeñas elecciones diarias.</blockquote>
+    </div>
+    <footer class="page-footer">
+      <span>QUÉ ESPERAR</span>
+      <span>04</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="checklist-preparacion" data-page="05">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Antes de empezar</span></div>
+    <div class="page-body">
+      
+<h1>Checklist de preparación</h1>
+<p>Marca cada punto antes de iniciar el día 1. Un buen inicio hace que los primeros días sean mucho más fáciles de sostener.</p>
+<div class="checklist">
+  <div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Elegí el día en que voy a empezar el protocolo</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Tomé mis medidas iniciales (cintura, abdomen, cadera)</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Definí un horario fijo para mi caminata o ejercicio diario</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Retiré de casa los ultraprocesados que más me tientan</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Tengo agua accesible durante el día (botella o jarra visible)</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Avisé a alguien cercano sobre mi compromiso de 21 días</span></div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>CHECKLIST DE PREPARACIÓN</span>
+      <span>05</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="evaluacion-inicial" data-page="06">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Punto de partida</span></div>
+    <div class="page-body">
+      
+<h1>Tu evaluación inicial</h1>
+<p>Completa esta página antes del día 1. Va a ser tu referencia real de comparación al final de los 21 días — más importante que la báscula.</p>
+<table class="measure-table">
+  <thead><tr><th>Zona</th><th>Medida inicial</th><th>Fecha</th></tr></thead>
+  <tbody>
+    <tr><td>Cintura (2 dedos sobre el ombligo)</td><td><span class="field-line"></span></td><td><span class="field-line"></span></td></tr><tr><td>Abdomen (a la altura del ombligo)</td><td><span class="field-line"></span></td><td><span class="field-line"></span></td></tr><tr><td>Cadera (parte más ancha)</td><td><span class="field-line"></span></td><td><span class="field-line"></span></td></tr>
+  </tbody>
+</table>
+<div class="assessment-goal">
+  <h3>Mi objetivo con este protocolo</h3>
+  <div class="journal-lines"><span class="field-line"></span><span class="field-line"></span></div>
+</div>
+<div class="card card--outline">
+  <h3>Mi compromiso</h3>
+  <p>Me comprometo a seguir este protocolo durante 21 días, sabiendo que no busco la perfección, sino la constancia. Voy a marcar cada día completado y voy a confiar en el proceso, incluso en los días difíciles.</p>
+  <div class="certificate__sign-row">
+    <span class="field-inline">Firma <span class="field-line"></span></span>
+    <span class="field-inline">Fecha de inicio <span class="field-line"></span></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>EVALUACIÓN INICIAL</span>
+      <span>06</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--chapter" id="capitulo-1" data-page="07">
+  <div class="page-inner">
+    
+    <div class="page-body">
+      
+<div class="chapter-opener">
+  
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Apertura Capítulo 1 — Fotografía editorial de apertura de capítulo: primer plano de una planta brotando en una maceta de barro, luz de mañana, fondo desenfocado en tonos verde sálvia.</span>
+</div>
+  <span class="eyebrow">Capítulo 1 · Días 1–7</span>
+  <span class="chapter-mark">01</span>
+  <h1>Activación</h1>
+  <blockquote class="editorial-quote">El progreso empieza con la decisión de empezar.</blockquote>
+  <p>Esta semana no busca resultados espectaculares — busca activar tu cuerpo y retirar lo que sobra. Cada día suma una pieza simple: menos ultraprocesados, más agua, primeros movimientos conscientes. Al llegar al día 7 vas a tener la primera evidencia real de que puedes sostener este compromiso.</p>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 DE 3</span>
+      <span>07</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--day layout--a" id="dia-01" data-page="08">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 1 · Día 01</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">01</span>
+  <div>
+    <span class="eyebrow">1 de 21 días</span>
+    <blockquote class="editorial-quote">No necesitas motivación perfecta, solo un primer movimiento.</blockquote>
+    <p class="day-objective">Dar el primer paso y activar tu cuerpo.</p>
+  </div>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Por qué la barriga se siente inflamada</h3>
+    <p class="text-soft">La hinchazón abdominal casi nunca es grasa acumulada de un día para otro: es, la mayoría de las veces, una respuesta inflamatoria a lo que comiste y a cómo viviste las últimas horas — sodio, ultraprocesados, poca agua, poco movimiento. Por eso el primer día del protocolo no exige esfuerzo intenso: exige quitar lo que sobra y empezar a moverte con intención.</p>
+  </div>
+</div>
+
+<div class="pillar-grid">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Camina 10 minutos</span><span class="pillar__body">Paso suave y constante, atenta a tu respiración y con la espalda erguida. No es cardio intenso: es una señal para tu cuerpo de que el movimiento vuelve a ser parte del día.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Fuera los ultraprocesados</span><span class="pillar__body">Elimina hoy embutidos, snacks industrializados y comidas listas. Sustitúyelos por opciones simples y frescas en cada comida — tu digestión lo va a notar antes que la balanza.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">2 litros, en sorbos pequeños</span><span class="pillar__body">Repártelos a lo largo del día en vez de tomarlos de una sola vez: así tu cuerpo los aprovecha mejor y evitas la sensación de pesadez.</span></div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Bebe 2L de agua hoy, en sorbos pequeños.</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Fácil</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">10 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué sensación quiero recordar al final de este primer día?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 · DÍA 01</span>
+      <span>08</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--day layout--b" id="dia-02" data-page="09">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 1 · Día 02</span></div>
+    <div class="page-body">
+      
+<div class="day-grid--c">
+  <div>
+    
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">02</span>
+  <div>
+    <span class="eyebrow">2 de 21 días</span>
+    <blockquote class="editorial-quote">Un cambio pequeño y sostenido vale más que diez cambios que no duran.</blockquote>
+    <p class="day-objective">Sumar tu primer hábito alimentario sin presión.</p>
+  </div>
+</div>
+    
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>El transverso abdominal, tu faja natural</h3>
+    <p class="text-soft">Debajo del músculo que se ve en el espejo hay uno que no se ve: el transverso abdominal, una banda que envuelve tu cintura como un corsé natural. Activarlo con la respiración —como en los hipopresivos— mejora la postura y la sensación de firmeza mucho antes de que cualquier cambio sea visible.</p>
+  </div>
+</div>
+    
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Mastica despacio, al menos 20 veces por bocado.</span>
+</div>
+    
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Fácil</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">15 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div>
+  </div>
+  <div>
+    
+<div class="day-grid--b">
+  
+  <div class="step-list__item">
+    <span class="step-number">1</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">15 abdominales hipopresivos</span><span class="pillar__body">Contrae el abdomen mientras exhalas todo el aire, sostén 3-5 segundos y repite con calma. La técnica importa más que la velocidad.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">2</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Jengibre en tu té de la mañana</span><span class="pillar__body">Agrega una rodaja fresca — es un aliado suave de la digestión y le da un pequeño empujón a tu metabolismo desde temprano.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">3</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Hidratación distribuida</span><span class="pillar__body">En vez de concentrar el agua en un par de momentos, llévala contigo y bebe con regularidad entre una actividad y otra.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">4</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg><span class="pillar__title">Consejo del día</span><span class="pillar__body">Elige una sola comida hoy para practicar comer sin pantallas — el resto del día puede seguir igual.</span></div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿En qué momento del día se me hace más fácil hidratarme?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 · DÍA 02</span>
+      <span>09</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--day layout--c" id="dia-03" data-page="10">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 1 · Día 03</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">03</span>
+  <div>
+    <span class="eyebrow">3 de 21 días</span>
+    <blockquote class="editorial-quote">El descanso también es parte del protocolo, no una excepción.</blockquote>
+    <p class="day-objective">Aumentar el ritmo y proteger tu descanso.</p>
+  </div>
+</div>
+<div class="day-grid--c">
+  <div>
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Cortisol, pantallas y barriga inflamada</h3>
+    <p class="text-soft">Dormir mal eleva el cortisol, la hormona del estrés — y el cortisol alto favorece la retención de líquidos y la sensación de hinchazón, además de aumentar el antojo por azúcar al día siguiente. La luz azul de las pantallas antes de dormir retrasa la producción de melatonina y afecta la calidad del sueño profundo, justo cuando tu cuerpo más lo necesita para reparar.</p>
+  </div>
+</div>
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Evita pantallas 1 hora antes de dormir.</span>
+</div>
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Fácil</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div></div>
+  <div>
+<div class="pillar-grid pillar-grid--stack">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Camina 20 minutos, ritmo más vivo</span><span class="pillar__body">Busca elevar ligeramente la frecuencia cardíaca sin llegar a sofocarte — un poco más rápido que el día 1.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Menos sal, más sabor</span><span class="pillar__body">Reduce la sal agregada en tus comidas de hoy y prueba sustituirla por hierbas, limón o especias: dan sabor sin retener líquidos.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Una botella como recordatorio</span><span class="pillar__body">Llévala contigo a todos lados hoy — verla es suficiente para recordar beber, sin necesidad de forzarte.</span></div>
+</div></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué rutina nocturna me ayudaría a dormir mejor esta semana?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 · DÍA 03</span>
+      <span>10</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--day layout--a" id="dia-04" data-page="11">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 1 · Día 04</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">04</span>
+  <div>
+    <span class="eyebrow">4 de 21 días</span>
+    <blockquote class="editorial-quote">No se trata de hacer más, se trata de no parar.</blockquote>
+    <p class="day-objective">Fortalecer tu centro con constancia, no intensidad.</p>
+  </div>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Fibra: la aliada silenciosa de la saciedad</h3>
+    <p class="text-soft">La fibra no se digiere como otros nutrientes — viaja más lento por tu sistema, alarga la sensación de saciedad y alimenta a las bacterias buenas de tu intestino, que están directamente relacionadas con la inflamación abdominal. Empezar el día con fibra, como en la avena, es una de las decisiones de mayor impacto con menor esfuerzo.</p>
+  </div>
+</div>
+
+<div class="pillar-grid">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Plancha abdominal</span><span class="pillar__body">3 series de 20 segundos, cuerpo alineado desde los hombros hasta los talones, sin dejar caer la cadera.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Fibra desde el desayuno</span><span class="pillar__body">La avena es una opción simple que ayuda a la sensación de saciedad y al tránsito intestinal — pruébala hoy.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Agua tibia matutina</span><span class="pillar__body">Además del vaso al despertar, mantén una botella a mano para seguir hidratándote durante el día.</span></div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Bebe agua tibia con limón al despertar.</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Fácil</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">15 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué comida de hoy me dejó más satisfecha por más tiempo?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 · DÍA 04</span>
+      <span>11</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--day layout--b" id="dia-05" data-page="12">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 1 · Día 05</span></div>
+    <div class="page-body">
+      
+<div class="day-grid--c">
+  <div>
+    
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">05</span>
+  <div>
+    <span class="eyebrow">5 de 21 días</span>
+    <blockquote class="editorial-quote">Hidratarte es el cambio más simple con el efecto más real.</blockquote>
+    <p class="day-objective">Sostener el hábito del agua como base de todo lo demás.</p>
+  </div>
+</div>
+    
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>La paradoja del agua y la retención</h3>
+    <p class="text-soft">Suena contraintuitivo, pero beber menos agua no reduce la hinchazón — la empeora. Cuando el cuerpo recibe poca agua, interpreta escasez y retiene la que tiene, como reserva. Beber lo suficiente, de forma constante, le indica a tu cuerpo que puede soltar lo que no necesita. Es, probablemente, el hábito con mejor relación esfuerzo-resultado de todo el protocolo.</p>
+  </div>
+</div>
+    
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Camina al menos 5.000 pasos hoy.</span>
+</div>
+    
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Fácil</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">15 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+  </div>
+  <div>
+    
+<div class="day-grid--b">
+  
+  <div class="step-list__item">
+    <span class="step-number">1</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Estiramiento abdominal guiado</span><span class="pillar__body">15 minutos de torsión y extensión de tronco, lento y consciente, para liberar tensión en la zona media.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">2</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Fuera gaseosas y jugos de caja</span><span class="pillar__body">Cambia por agua, agua saborizada natural o infusiones sin azúcar — solo por hoy, nota la diferencia.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">3</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Botella siempre visible</span><span class="pillar__body">Tenerla a la vista es, en sí mismo, el recordatorio más efectivo para beber con regularidad.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">4</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg><span class="pillar__title">Consejo del día</span><span class="pillar__body">Agrega rodajas de pepino o menta a tu botella — hace que beber agua se sienta como un pequeño placer, no una tarea.</span></div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Noté alguna diferencia en la hinchazón desde el día 1?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 · DÍA 05</span>
+      <span>12</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--day layout--c" id="dia-06" data-page="13">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 1 · Día 06</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">06</span>
+  <div>
+    <span class="eyebrow">6 de 21 días</span>
+    <blockquote class="editorial-quote">Comer despacio es una forma de respetar tu cuerpo.</blockquote>
+    <p class="day-objective">Comer con atención, no con prisa.</p>
+  </div>
+</div>
+<div class="day-grid--c">
+  <div>
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Los 20 minutos que decide tu cerebro</h3>
+    <p class="text-soft">Tu cerebro tarda, en promedio, unos 20 minutos en recibir la señal de saciedad que envía el estómago. Comer rápido significa comer más de lo necesario antes de que esa señal llegue. Comer despacio, sin distracciones, no es solo un gesto de calma: es una herramienta fisiológica real para comer la cantidad que tu cuerpo efectivamente necesita.</p>
+  </div>
+</div>
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Duerme 7-8 horas esta noche.</span>
+</div>
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Fácil</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">25 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div></div>
+  <div>
+<div class="pillar-grid pillar-grid--stack">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Caminata + sentadillas</span><span class="pillar__body">25 minutos de caminata combinados con 3 series de 15 sentadillas, controlando el descenso y el peso en los talones.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Una comida sin pantallas</span><span class="pillar__body">Elige al menos una comida del día para comerla despacio y sin distracciones, masticando cada bocado más veces de lo habitual.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Antes de cada comida</span><span class="pillar__body">Un vaso de agua al despertar y otro antes de cada comida principal — ayuda también a regular el apetito.</span></div>
+</div></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Cómo se sintió comer sin prisa, comparado con mi ritmo habitual?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 · DÍA 06</span>
+      <span>13</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 page--day layout--milestone" id="dia-07" data-page="14">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 1 · Día 07</span></div>
+    <div class="page-body">
+      
+<div class="milestone-day">
+  
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Cierre día 7 — Vista cenital de un cuaderno abierto con una semana marcada con checks a mano, taza de té al lado, luz de mañana sobre madera clara.</span>
+</div>
+  <span class="eyebrow">7 de 21 días · Día marco</span>
+  <blockquote class="editorial-quote editorial-quote--center">Llegaste hasta el día 7. Eso ya es evidencia de que puedes sostenerlo.</blockquote>
+  <p class="day-objective day-objective--center">Cerrar tu primera semana y reconocer tu esfuerzo.</p>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Por qué la primera semana es la más difícil</h3>
+    <p class="text-soft">Un hábito nuevo exige más energía mental las primeras veces, porque tu cerebro todavía no lo automatizó — cada decisión se siente como una decisión consciente. Llegar al día 7 no significa que ya sea fácil: significa que sostuviste el esfuerzo consciente lo suficiente como para que la semana 2 empiece a sentirse distinta. Eso es, exactamente, lo que este día celebra.</p>
+  </div>
+</div>
+
+<div class="pillar-compact-row">
+  
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg>
+    <span>Descanso activo</span>
+  </div>
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg>
+    <span>Día de reset</span>
+  </div>
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg>
+    <span>Cierre de semana hidratada</span>
+  </div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">¡Celebra tu semana! Toma tus medidas.</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Recuperación</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué día fue el más difícil esta semana y qué hizo que igual lo sostuviera?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 · DÍA 07</span>
+      <span>14</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--1 " id="cierre-semana-1" data-page="15">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Cierre de semana</span></div>
+    <div class="page-body">
+      
+<h1>Fin de la Semana 1 — Activación</h1>
+<p>Toma tus medidas ahora y compáralas con tu punto de partida. Sentir el progreso — aunque sea pequeño — es lo que sostiene la constancia en la próxima semana.</p>
+<table class="measure-table">
+  <thead><tr><th>Zona</th><th>Medida esta semana</th></tr></thead>
+  <tbody>
+    <tr><td>Cintura</td><td><span class="field-line"></span></td></tr>
+    <tr><td>Abdomen</td><td><span class="field-line"></span></td></tr>
+    <tr><td>Cadera</td><td><span class="field-line"></span></td></tr>
+  </tbody>
+</table>
+<div class="journal">
+  <h2>Diario de la semana</h2>
+  <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 1 — REFLEXIÓN</span>
+      <span>15</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--chapter" id="capitulo-2" data-page="16">
+  <div class="page-inner">
+    
+    <div class="page-body">
+      
+<div class="chapter-opener">
+  
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Apertura Capítulo 2 — Fotografía editorial de apertura de capítulo: zapatillas de caminar junto a una puerta abierta hacia un jardín, luz de media mañana, composición serena.</span>
+</div>
+  <span class="eyebrow">Capítulo 2 · Días 8–14</span>
+  <span class="chapter-mark">02</span>
+  <h1>Intensificación</h1>
+  <blockquote class="editorial-quote">La constancia transforma lo que la intensidad sola no alcanza.</blockquote>
+  <p>Tu cuerpo ya reconoce la rutina de la semana 1. Ahora subimos un escalón: un poco más de movimiento, hábitos alimentarios más específicos y los primeros cambios que vas a empezar a notar en el espejo y en cómo te queda la ropa.</p>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 DE 3</span>
+      <span>16</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--day layout--a" id="dia-08" data-page="17">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 2 · Día 08</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">08</span>
+  <div>
+    <span class="eyebrow">8 de 21 días</span>
+    <blockquote class="editorial-quote">Tu cuerpo ya está listo para un poco más.</blockquote>
+    <p class="day-objective">Subir un escalón sin perder la base que ya construiste.</p>
+  </div>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Los oblicuos y la geometría de la cintura</h3>
+    <p class="text-soft">La sensación de cintura definida no depende solo del recto abdominal (el músculo central), sino de los oblicuos, que envuelven los costados en diagonal. Trabajarlos con movimientos rotacionales controlados —como el que harás hoy— tiene más impacto en la forma de la cintura que repetir el mismo ejercicio frontal todos los días.</p>
+  </div>
+</div>
+
+<div class="pillar-grid">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Bicicleta abdominal</span><span class="pillar__body">3 series de 15 repeticiones por lado, llevando el codo hacia la rodilla opuesta con control, sin tirar del cuello.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Té de manzanilla post-comida</span><span class="pillar__body">Una taza después de una comida es un aliado suave para la digestión y la sensación de hinchazón.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">La botella como aliada visual</span><span class="pillar__body">Llevarla contigo sigue siendo, en la semana 2, el recordatorio más simple y efectivo.</span></div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Evita harina blanca hoy.</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué cambió en mi energía entre el día 1 y hoy?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 · DÍA 08</span>
+      <span>17</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--day layout--b" id="dia-09" data-page="18">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 2 · Día 09</span></div>
+    <div class="page-body">
+      
+<div class="day-grid--c">
+  <div>
+    
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">09</span>
+  <div>
+    <span class="eyebrow">9 de 21 días</span>
+    <blockquote class="editorial-quote">Lo que comes primero en el día define cómo te sientes el resto de él.</blockquote>
+    <p class="day-objective">Priorizar proteína en cada comida.</p>
+  </div>
+</div>
+    
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Proteína: saciedad que dura horas</h3>
+    <p class="text-soft">De los tres macronutrientes, la proteína es la que más tiempo mantiene la sensación de saciedad y la que exige más energía al cuerpo para digerirla. Empezar el día con una fuente de proteína real —huevo, yogur natural, legumbres— reduce el antojo de media mañana mucho más que cualquier fuerza de voluntad.</p>
+  </div>
+</div>
+    
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Bebe 500 ml de agua antes del almuerzo.</span>
+</div>
+    
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">30 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+  </div>
+  <div>
+    
+<div class="day-grid--b">
+  
+  <div class="step-list__item">
+    <span class="step-number">1</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Camina 30 minutos, buen ritmo</span><span class="pillar__body">Uno de los movimientos más simples y efectivos para sostener el metabolismo activo todo el día.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">2</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Proteína en cada comida principal</span><span class="pillar__body">Incluye huevo, pollo, pescado o legumbres en cada una de tus comidas principales de hoy.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">3</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">También por la tarde</span><span class="pillar__body">Sigue bebiendo agua durante la tarde, no solo antes del almuerzo — es cuando más se olvida.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">4</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg><span class="pillar__title">Consejo del día</span><span class="pillar__body">Deja lista una fuente de proteína de fácil acceso (huevos duros, yogur) para cuando el hambre llegue rápido.</span></div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿En qué comida me costó más incluir proteína hoy?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 · DÍA 09</span>
+      <span>18</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--day layout--c" id="dia-10" data-page="19">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 2 · Día 10</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">10</span>
+  <div>
+    <span class="eyebrow">10 de 21 días</span>
+    <blockquote class="editorial-quote">La postura cambia antes que la medida — y también cuenta.</blockquote>
+    <p class="day-objective">Mejorar tu postura mientras fortaleces el abdomen.</p>
+  </div>
+</div>
+<div class="day-grid--c">
+  <div>
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Presión intraabdominal y postura</h3>
+    <p class="text-soft">Cuando te encorvas, el abdomen pierde tono de sostén y la barriga tiende a proyectarse hacia adelante, incluso sin cambio real de medidas. Mantenerte erguida activa naturalmente el core como sostén postural — es, literalmente, un ejercicio abdominal que puedes practicar todo el día sin darte cuenta.</p>
+  </div>
+</div>
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Mantente erguida todo el día.</span>
+</div>
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div></div>
+  <div>
+<div class="pillar-grid pillar-grid--stack">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Plancha lateral</span><span class="pillar__body">2 series de 20 segundos por lado, cadera elevada y cuerpo en línea recta — activa el oblicuo.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Cambia el dulce por fruta</span><span class="pillar__body">El postre o snack dulce de hoy, cámbialo por una fruta entera: mismo sabor dulce, más fibra, menor impacto en tu energía.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Botella siempre a la vista</span><span class="pillar__body">Mantenla visible y bebe con regularidad a lo largo del día, como ya es costumbre.</span></div>
+</div></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿En qué momentos del día noto que se me cae la postura?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 · DÍA 10</span>
+      <span>19</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--day layout--a" id="dia-11" data-page="20">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 2 · Día 11</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">11</span>
+  <div>
+    <span class="eyebrow">11 de 21 días</span>
+    <blockquote class="editorial-quote">Constancia con buena forma vale más que velocidad.</blockquote>
+    <p class="day-objective">Sumar intensidad sin sacrificar la forma.</p>
+  </div>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Carbohidratos rápidos y la sensación de hinchazón</h3>
+    <p class="text-soft">No todos los carbohidratos se comportan igual: el pan blanco, el arroz refinado y la pasta se digieren rápido y elevan la glucosa con velocidad, lo que puede favorecer la retención de líquidos e inflamación en algunas personas. Reducir su porción en la cena — cuando el cuerpo los necesita menos para energía — y darle más espacio a vegetales y proteína es un ajuste simple con efecto real en cómo te sientes al día siguiente.</p>
+  </div>
+</div>
+
+<div class="pillar-grid">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Jumping jacks + abdominales</span><span class="pillar__body">3 series de 30 repeticiones seguidas de una serie de abdominales — eleva el ritmo cardíaco antes de tonificar el core.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Menos carbohidrato en la cena</span><span class="pillar__body">Reduce la porción de pan, arroz o pasta en la cena de hoy y da más espacio a vegetales y proteína.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Antes de cada comida principal</span><span class="pillar__body">Un vaso al despertar y otro antes de cada comida principal — un ritmo que ya empieza a sentirse natural.</span></div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Camina 10 minutos después del almuerzo.</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Cómo dormí anoche, comparado con el resto de la semana?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 · DÍA 11</span>
+      <span>20</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--day layout--b" id="dia-12" data-page="21">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 2 · Día 12</span></div>
+    <div class="page-body">
+      
+<div class="day-grid--c">
+  <div>
+    
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">12</span>
+  <div>
+    <span class="eyebrow">12 de 21 días</span>
+    <blockquote class="editorial-quote">El movimiento suave también transforma.</blockquote>
+    <p class="day-objective">Dar espacio a tu cuerpo para reparar y estirar.</p>
+  </div>
+</div>
+    
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Por qué la intensidad constante no es la meta</h3>
+    <p class="text-soft">Alternar días de mayor y menor intensidad no es una pausa del protocolo: es parte de él. El cuerpo consolida fuerza y disminuye inflamación en los momentos de menor exigencia, no solo en el esfuerzo. Un día suave, bien aprovechado, rinde tanto como un día intenso mal recuperado.</p>
+  </div>
+</div>
+    
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">No comas 2 horas antes de dormir.</span>
+</div>
+    
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div>
+  </div>
+  <div>
+    
+<div class="day-grid--b">
+  
+  <div class="step-list__item">
+    <span class="step-number">1</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Yoga o pilates suave</span><span class="pillar__body">20 minutos enfocados en zona media y movilidad de cadera — ideal para un día de menor intensidad.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">2</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Mitad del plato en vegetales</span><span class="pillar__body">Aumenta la cantidad de verduras en tu plato principal de hoy — apunta a que ocupen al menos la mitad.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">3</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Repartida, como siempre</span><span class="pillar__body">Sigue distribuyendo tu hidratación a lo largo del día en vez de concentrarla de una sola vez.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">4</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg><span class="pillar__title">Consejo del día</span><span class="pillar__body">Si el hambre llega tarde, un té sin azúcar suele ser suficiente — dale la oportunidad antes de recurrir a comida.</span></div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué se siente distinto en mi cuerpo en un día más suave como hoy?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 · DÍA 12</span>
+      <span>21</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--day layout--c" id="dia-13" data-page="22">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 2 · Día 13</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">13</span>
+  <div>
+    <span class="eyebrow">13 de 21 días</span>
+    <blockquote class="editorial-quote">Compara con el día 7, no con la perfección.</blockquote>
+    <p class="day-objective">Notar los primeros cambios reales de esta semana.</p>
+  </div>
+</div>
+<div class="day-grid--c">
+  <div>
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Por qué comparar con la perfección te sabotea</h3>
+    <p class="text-soft">Comparar tu progreso con un ideal abstracto casi siempre genera frustración, porque el ideal no tiene una línea de partida real. Comparar con tu propio día 7, en cambio, te muestra un cambio genuino y medible. El progreso sostenible se mide contra uno mismo, no contra una imagen externa.</p>
+  </div>
+</div>
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Compara tus medidas con el día 7.</span>
+</div>
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div></div>
+  <div>
+<div class="pillar-grid pillar-grid--stack">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Trote suave, ritmo conversacional</span><span class="pillar__body">20 minutos a un ritmo en el que puedas hablar sin quedarte sin aire — la señal de que estás en la zona correcta.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Agua con pepino y menta</span><span class="pillar__body">Bébela a lo largo del día: hidratación con un extra refrescante y natural que además invita a beber más.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Botella siempre contigo</span><span class="pillar__body">Reutilizable, visible, como recordatorio constante — ya forma parte de tu rutina.</span></div>
+</div></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué mejoró esta semana que no esperaba notar?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 · DÍA 13</span>
+      <span>22</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 page--day layout--milestone" id="dia-14" data-page="23">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 2 · Día 14</span></div>
+    <div class="page-body">
+      
+<div class="milestone-day">
+  
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Cierre día 14 — Diario abierto con escritura a mano junto a una taza de infusión, luz de atardecer entrando por una ventana, tonos cálidos.</span>
+</div>
+  <span class="eyebrow">14 de 21 días · Día marco</span>
+  <blockquote class="editorial-quote editorial-quote--center">¿Qué mejoró? Anótalo — lo vas a necesitar en la semana 3.</blockquote>
+  <p class="day-objective day-objective--center">Cerrar la segunda semana con una reflexión honesta.</p>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>La semana en la que el hábito empieza a ser automático</h3>
+    <p class="text-soft">Alrededor de la segunda semana, muchas de las decisiones que al principio exigían esfuerzo consciente —elegir agua en vez de gaseosa, caminar en vez de quedarte quieta— empiezan a requerir menos negociación interna. Eso no es casualidad: es la repetición consistente haciendo su trabajo. La semana 3 se construye sobre esta base.</p>
+  </div>
+</div>
+
+<div class="pillar-compact-row">
+  
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg>
+    <span>Descanso activo consciente</span>
+  </div>
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg>
+    <span>Semillas de lino molidas</span>
+  </div>
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg>
+    <span>Adelantarte a la sed</span>
+  </div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Reflexiona: ¿qué mejoró esta semana?</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Recuperación</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué hábito de esta semana quiero llevar conmigo después del día 21?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 · DÍA 14</span>
+      <span>23</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--2 " id="cierre-semana-2" data-page="24">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Cierre de semana</span></div>
+    <div class="page-body">
+      
+<h1>Fin de la Semana 2 — Intensificación</h1>
+<p>Vuelve a medir y compara con la semana pasada. Ya empezaste a construir algo que se sostiene solo — esta semana lo confirma con números.</p>
+<table class="measure-table">
+  <thead><tr><th>Zona</th><th>Medida esta semana</th></tr></thead>
+  <tbody>
+    <tr><td>Cintura</td><td><span class="field-line"></span></td></tr>
+    <tr><td>Abdomen</td><td><span class="field-line"></span></td></tr>
+    <tr><td>Cadera</td><td><span class="field-line"></span></td></tr>
+  </tbody>
+</table>
+<div class="journal">
+  <h2>Diario de la semana</h2>
+  <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 2 — REFLEXIÓN</span>
+      <span>24</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  page--halfway" id="mitad-del-camino" data-page="25">
+  <div class="page-inner">
+    
+    <div class="page-body">
+      
+<div class="halfway">
+  
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Página intermedia — Fotografía editorial de página completa: sendero de piedra entre vegetación, luz de mediodía filtrada por hojas, sensación de camino a mitad de recorrido.</span>
+</div>
+  <blockquote class="editorial-quote editorial-quote--center">Tu cuerpo ya reconoce esta rutina. Confía en lo que construiste — lo que sigue es solo continuar.</blockquote>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>MITAD DEL CAMINO</span>
+      <span>25</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--chapter" id="capitulo-3" data-page="26">
+  <div class="page-inner">
+    
+    <div class="page-body">
+      
+<div class="chapter-opener">
+  
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Apertura Capítulo 3 — Fotografía editorial de apertura de capítulo: manos sosteniendo una taza de infusión junto a una ventana con vista a un jardín, luz cálida de atardecer.</span>
+</div>
+  <span class="eyebrow">Capítulo 3 · Días 15–21</span>
+  <span class="chapter-mark">03</span>
+  <h1>Consolidación</h1>
+  <blockquote class="editorial-quote">No es magia, es repetición con propósito.</blockquote>
+  <p>La semana decisiva. Tus hábitos ya están casi automáticos — esta semana se trata de sostenerlos hasta el final y de medir, con números reales, todo lo que construiste desde el día 1.</p>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 DE 3</span>
+      <span>26</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--day layout--a" id="dia-15" data-page="27">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 3 · Día 15</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">15</span>
+  <div>
+    <span class="eyebrow">15 de 21 días</span>
+    <blockquote class="editorial-quote">Soltar hábitos viejos también es progreso.</blockquote>
+    <p class="day-objective">Eliminar lo que ya no te sirve.</p>
+  </div>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Alcohol, retención y calidad del sueño</h3>
+    <p class="text-soft">El alcohol afecta la hinchazón abdominal por dos vías: favorece la retención de líquidos y reduce la calidad del sueño profundo, justo la fase en la que el cuerpo repara tejidos y regula hormonas. Eliminarlo por un día no es una restricción moral — es darle a tu cuerpo un descanso metabólico real.</p>
+  </div>
+</div>
+
+<div class="pillar-grid">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Hipopresivo avanzado</span><span class="pillar__body">15 minutos combinando respiración y contracción profunda del abdomen, en series de 30-40 segundos.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Sin alcohol hoy</span><span class="pillar__body">Elimínalo por completo — reduce la retención de líquidos y mejora la calidad del sueño de esta noche.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Visible y constante</span><span class="pillar__body">Mantén tu botella a la vista y bebe con regularidad a lo largo del día.</span></div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Anota tu estado de ánimo hoy.</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media-Alta</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">15 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué hábito de la semana 1 ya no necesito recordar conscientemente?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 · DÍA 15</span>
+      <span>27</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--day layout--b" id="dia-16" data-page="28">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 3 · Día 16</span></div>
+    <div class="page-body">
+      
+<div class="day-grid--c">
+  <div>
+    
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">16</span>
+  <div>
+    <span class="eyebrow">16 de 21 días</span>
+    <blockquote class="editorial-quote">No es restricción, es organización de tu ventana de comidas.</blockquote>
+    <p class="day-objective">Sostener el ayuno nocturno con disciplina amable.</p>
+  </div>
+</div>
+    
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>12 horas de descanso digestivo</h3>
+    <p class="text-soft">El sistema digestivo, como cualquier otro sistema del cuerpo, se beneficia de una ventana de descanso. Cerrar las comidas 12 horas antes del desayuno del día siguiente le da tiempo a tu digestión para completar su trabajo sin interrupciones, lo que suele traducirse en menos hinchazón matutina y mejor calidad de sueño.</p>
+  </div>
+</div>
+    
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Prepara tus comidas del día siguiente.</span>
+</div>
+    
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media-Alta</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">35 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div>
+  </div>
+  <div>
+    
+<div class="day-grid--b">
+  
+  <div class="step-list__item">
+    <span class="step-number">1</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Caminata intensa</span><span class="pillar__body">35 minutos, el entrenamiento cardiovascular más largo del protocolo — ritmo firme pero sostenible.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">2</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Cierra tu ventana 12h antes</span><span class="pillar__body">Por ejemplo, última comida a las 19h si desayunas a las 7h — dale descanso a tu digestión.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">3</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Ritmo ya instalado</span><span class="pillar__body">Un vaso al despertar y otro antes de cada comida principal, como ya es tu costumbre.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">4</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg><span class="pillar__title">Consejo del día</span><span class="pillar__body">Organizar la comida de mañana hoy reduce las decisiones impulsivas de último minuto — el ambiente vuelve a hacer el trabajo por ti.</span></div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Cómo se siente mi digestión en las mañanas desde que empecé el protocolo?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 · DÍA 16</span>
+      <span>28</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--day layout--c" id="dia-17" data-page="29">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 3 · Día 17</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">17</span>
+  <div>
+    <span class="eyebrow">17 de 21 días</span>
+    <blockquote class="editorial-quote">Tu cuerpo cambia antes de que tu mente lo note.</blockquote>
+    <p class="day-objective">Registrar tu progreso en una foto.</p>
+  </div>
+</div>
+<div class="day-grid--c">
+  <div>
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Por qué una foto dice más que la báscula</h3>
+    <p class="text-soft">El peso corporal fluctúa por agua, digestión y ciclo hormonal — no siempre refleja el cambio real. Una fotografía, tomada en las mismas condiciones que la del día 1, captura composición corporal, postura y hasta la forma en que llevas tu propio cuerpo. Es, probablemente, la métrica más honesta de todo el protocolo.</p>
+  </div>
+</div>
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Toma una foto de tu progreso.</span>
+</div>
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media-Alta</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">25 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div></div>
+  <div>
+<div class="pillar-grid pillar-grid--stack">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Sentadillas + plancha combinadas</span><span class="pillar__body">3 series alternando 12 sentadillas con 20 segundos de plancha, sin pausa entre ejercicios.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Proteína magra en almuerzo y cena</span><span class="pillar__body">Pollo, pescado o claras de huevo hoy, para sostener la saciedad en las dos comidas principales.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Repartida como cada semana</span><span class="pillar__body">Distribuye tu hidratación a lo largo del día en vez de concentrarla de una sola vez.</span></div>
+</div></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué noto en esta foto que la báscula no me contaría?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 · DÍA 17</span>
+      <span>29</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--day layout--a" id="dia-18" data-page="30">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 3 · Día 18</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">18</span>
+  <div>
+    <span class="eyebrow">18 de 21 días</span>
+    <blockquote class="editorial-quote">Aprender a celebrarte de otra forma es parte del protocolo.</blockquote>
+    <p class="day-objective">Celebrar sin usar comida como premio.</p>
+  </div>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Dopamina sin depender de la comida</h3>
+    <p class="text-soft">Usar comida como recompensa es un hábito aprendido, no una necesidad biológica — y la dopamina, la señal cerebral de placer y logro, responde igual de bien a otras fuentes: música, movimiento, un baño largo, tiempo con alguien querido. Practicar una recompensa no alimentaria hoy entrena a tu cerebro a ampliar su repertorio de placer.</p>
+  </div>
+</div>
+
+<div class="pillar-grid">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Baile libre</span><span class="pillar__body">20 minutos con música que te guste, sin coreografía — el objetivo es disfrutar el movimiento, no seguir pasos.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Agua con limón, 3 veces al día</span><span class="pillar__body">Mañana, tarde y noche — un hábito simple de hidratación con un toque cítrico.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Botella reutilizable siempre contigo</span><span class="pillar__body">El recordatorio visual sigue siendo tu mejor herramienta.</span></div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Date un premio no alimentario.</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media-Alta</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">20 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué premio no alimentario elegí hoy y cómo me hizo sentir?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 · DÍA 18</span>
+      <span>30</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--day layout--b" id="dia-19" data-page="31">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 3 · Día 19</span></div>
+    <div class="page-body">
+      
+<div class="day-grid--c">
+  <div>
+    
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">19</span>
+  <div>
+    <span class="eyebrow">19 de 21 días</span>
+    <blockquote class="editorial-quote">Dormir temprano hoy es entrenar mejor mañana.</blockquote>
+    <p class="day-objective">Priorizar el sueño como parte de la recuperación.</p>
+  </div>
+</div>
+    
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Lo que repara tu cuerpo mientras duermes</h3>
+    <p class="text-soft">Durante el sueño profundo el cuerpo libera hormona de crecimiento, repara tejido muscular y regula las hormonas del apetito (leptina y grelina). Dormir menos de lo necesario no solo afecta tu energía: también aumenta el antojo de azúcar al día siguiente. A esta altura del protocolo, el descanso es tan parte del entrenamiento como el movimiento.</p>
+  </div>
+</div>
+    
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Duerme temprano: prioriza tu recuperación.</span>
+</div>
+    
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media-Alta</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">25 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+  </div>
+  <div>
+    
+<div class="day-grid--b">
+  
+  <div class="step-list__item">
+    <span class="step-number">1</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Trote o bicicleta moderada</span><span class="pillar__body">25 minutos a ritmo moderado — un movimiento cardiovascular sostenido para cerrar bien la semana.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">2</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Sin edulcorantes artificiales</span><span class="pillar__body">Elimínalos de bebidas y alimentos hoy — dale a tu paladar un descanso del sabor ultra-dulce.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">3</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Adelántate a la sed</span><span class="pillar__body">Antes de sentir sed, ya deberías haber bebido agua — no esperes la señal del cuerpo.</span></div>
+  </div>
+  <div class="step-list__item">
+    <span class="step-number">4</span>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg><span class="pillar__title">Consejo del día</span><span class="pillar__body">Adelanta tu rutina nocturna 30 minutos hoy — el efecto se siente más en cómo despiertas que en cómo te acuestas.</span></div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Cómo cambió mi energía matutina desde que empecé a cuidar mi sueño?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 · DÍA 19</span>
+      <span>31</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--day layout--c" id="dia-20" data-page="32">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 3 · Día 20</span></div>
+    <div class="page-body">
+      
+
+<div class="day-header">
+  <span class="chapter-mark chapter-mark--day">20</span>
+  <div>
+    <span class="eyebrow">20 de 21 días</span>
+    <blockquote class="editorial-quote">Ya casi llegas — no aflojes ahora.</blockquote>
+    <p class="day-objective">Dar el máximo en tu penúltimo día.</p>
+  </div>
+</div>
+<div class="day-grid--c">
+  <div>
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Alimentación antiinflamatoria, en una sola imagen</h3>
+    <p class="text-soft">Si tuvieras que resumir todo el protocolo en un plato, sería este: vegetales variados, proteína magra, grasas buenas (palta, aceite de oliva, frutos secos) y agua suficiente. No es una fórmula nueva — es la síntesis de los últimos 19 días. Hoy la practicas de forma completa, de principio a fin.</p>
+  </div>
+</div>
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">Bebe té verde antes del ejercicio.</span>
+</div>
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Media-Alta</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">25 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Media</span></div>
+</div></div>
+  <div>
+<div class="pillar-grid pillar-grid--stack">
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg><span class="pillar__title">Abdominales completos</span><span class="pillar__body">4 series hasta el límite cómodo de repeticiones, priorizando la técnica sobre la cantidad.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg><span class="pillar__title">Día antiinflamatorio completo</span><span class="pillar__body">Vegetales, proteína magra, grasas buenas (palta, aceite de oliva, frutos secos) y agua — todo el día.</span></div>
+  <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg><span class="pillar__title">Visible y constante</span><span class="pillar__body">Mantén tu botella a la vista y bebe con regularidad a lo largo del día.</span></div>
+</div></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Qué de todo lo aprendido estas 3 semanas ya se siente automático?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 · DÍA 20</span>
+      <span>32</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 page--day layout--milestone" id="dia-21" data-page="33">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Semana 3 · Día 21</span></div>
+    <div class="page-body">
+      
+<div class="milestone-day">
+  
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Cierre día 21 — Amanecer visto desde un sendero abierto, figura caminando de espaldas hacia la luz, tonos verdes y dorados, sensación de apertura y logro.</span>
+</div>
+  <span class="eyebrow">21 de 21 días · Día marco</span>
+  <blockquote class="editorial-quote editorial-quote--center">Llegaste. Ahora toca ver, con números, todo lo que sostuviste.</blockquote>
+  <p class="day-objective day-objective--center">Cerrar tu protocolo y medir tu transformación real.</p>
+</div>
+
+<div class="callout">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="callout__icon" ><circle cx="12" cy="10" r="6"/><path d="M9.5 21h5M10 18v3M14 18v3M9 10h6M12 7v6"/></svg>
+  <div>
+    <h3>Lo que realmente cambiaste en 21 días</h3>
+    <p class="text-soft">El número en la cinta métrica es real, pero no es lo único que cambió. Sostuviste una decisión todos los días durante tres semanas, incluso cuando no tenías ganas. Ese tipo de constancia es una habilidad — y ya la practicaste lo suficiente como para que se vuelva parte de quién eres, no solo algo que hiciste una vez.</p>
+  </div>
+</div>
+
+<div class="pillar-compact-row">
+  
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v5l-3.5 3.5M12 12l3.5 3.5M9 9.5 6 11M15 9.5l3 1.5"/></svg>
+    <span>Caminata de celebración</span>
+  </div>
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><path d="M6 3c-1.5 2-1.5 5 0 7s3.5 2 3.5 2M12 3v4M9.5 21c0-4 1-6 2.5-6s2.5 2 2.5 6M4 21h16"/></svg>
+    <span>Comida de celebración, sin culpa</span>
+  </div>
+  <div class="pillar-compact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar-compact__icon" ><path d="M12 3c3 4 5 7.2 5 10a5 5 0 0 1-10 0c0-2.8 2-6 5-10Z"/></svg>
+    <span>Como cada día de estas 3 semanas</span>
+  </div>
+</div>
+
+<div class="today-target">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="today-target__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+  <span class="today-target__text">¡Toma tus medidas finales y compara!</span>
+</div>
+
+<div class="badge-row">
+  <div class="badge"><span class="badge__label">Dificultad</span><span class="badge__value">Recuperación</span></div>
+  <div class="badge"><span class="badge__label">Tiempo</span><span class="badge__value">40 min</span></div>
+  <div class="badge"><span class="badge__label">Prioridad</span><span class="badge__value">Alta</span></div>
+</div>
+
+<div class="day-trackers">
+  <div class="tracker-row tracker-row--3">
+    <div class="tracker">
+      <span class="tracker__label">Agua</span>
+      <div class="water-tracker"><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass is-filled"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span><span class="water-tracker__glass"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Energía</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+    <div class="tracker">
+      <span class="tracker__label">Ánimo</span>
+      <div class="scale-tracker"><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span><span class="scale-tracker__dot"></span></div>
+    </div>
+  </div>
+  <div class="tracker-row">
+    <div class="tracker"><span class="tracker__label">Victoria del día</span><span class="field-line"></span></div>
+    <div class="tracker"><span class="tracker__label">Peso / medidas (opc.)</span><span class="field-line"></span></div>
+  </div>
+  <div class="tracker">
+    <span class="tracker__label">¿Quién soy hoy que no era el día 1?</span>
+    <span class="field-line"></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 · DÍA 21</span>
+      <span>33</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page week--3 " id="cierre-semana-3" data-page="34">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Cierre de semana</span></div>
+    <div class="page-body">
+      
+<h1>Fin de la Semana 3 — Consolidación</h1>
+<p>Última medición de la semana. Lo que sigue ya no es el protocolo — es tu nueva normalidad, y esta página es la prueba de cómo llegaste hasta acá.</p>
+<table class="measure-table">
+  <thead><tr><th>Zona</th><th>Medida esta semana</th></tr></thead>
+  <tbody>
+    <tr><td>Cintura</td><td><span class="field-line"></span></td></tr>
+    <tr><td>Abdomen</td><td><span class="field-line"></span></td></tr>
+    <tr><td>Cadera</td><td><span class="field-line"></span></td></tr>
+  </tbody>
+</table>
+<div class="journal">
+  <h2>Diario de la semana</h2>
+  <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>SEMANA 3 — REFLEXIÓN</span>
+      <span>34</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="calendario-visual" data-page="35">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Visión general</span></div>
+    <div class="page-body">
+      
+<h1>Calendario visual de los 21 días</h1>
+<p>Usa esta vista rápida para marcar tu progreso día a día de un vistazo.</p>
+<div class="calendar-grid">
+  
+  <div class="calendar-col">
+    <span class="calendar-col__head">Semana 1</span>
+    <div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 1 — El primer movimiento</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 2 — Sumar sin presión</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 3 — El descanso también cuenta</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 4 — Fortalecer con constancia</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 5 — El agua como base</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 6 — Comer con atención</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 7 — Primera semana sostenida</span></div>
+  </div>
+  <div class="calendar-col">
+    <span class="calendar-col__head">Semana 2</span>
+    <div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 8 — Subir un escalón</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 9 — Empezar bien el día</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 10 — La postura también cuenta</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 11 — Sumar intensidad con forma</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 12 — Espacio para reparar</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 13 — Notar los primeros cambios</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 14 — Segunda semana consolidada</span></div>
+  </div>
+  <div class="calendar-col">
+    <span class="calendar-col__head">Semana 3</span>
+    <div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 15 — Soltar lo que no sirve</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 16 — La ventana de descanso digestivo</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 17 — El cuerpo cambia antes que la mente</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 18 — Celebrar distinto</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 19 — Dormir para recuperar</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 20 — Dar el máximo con calma</span></div><div class="calendar-col__day"><span class="calendar-col__box"></span><span>Día 21 — Llegaste</span></div>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>CALENDARIO VISUAL</span>
+      <span>35</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="resultados-finales" data-page="36">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">¡Llegaste al día 21!</span></div>
+    <div class="page-body">
+      
+<h1>Tus resultados finales</h1>
+<p>Completaste el protocolo. Ahora es momento de medir tus resultados finales y compararlos con tu punto de partida. Eres capaz de más de lo que creías el día 1.</p>
+<table class="measure-table">
+  <thead><tr><th>Zona</th><th>Medida inicial</th><th>Medida final</th><th>Reducción</th></tr></thead>
+  <tbody>
+    <tr><td>Cintura</td><td><span class="field-line"></span></td><td><span class="field-line"></span></td><td><span class="field-line"></span></td></tr><tr><td>Abdomen</td><td><span class="field-line"></span></td><td><span class="field-line"></span></td><td><span class="field-line"></span></td></tr><tr><td>Cadera</td><td><span class="field-line"></span></td><td><span class="field-line"></span></td><td><span class="field-line"></span></td></tr>
+  </tbody>
+</table>
+<div class="callout callout--gold">
+  <div><h3>Recuerda</h3><p>En 21 días reprogramaste tu cuerpo, creaste nuevos hábitos y demostraste que eres capaz de comprometerte con tu bienestar. Eso no tiene precio.</p></div>
+</div>
+<div class="journal">
+  <h2>Mis notas y reflexiones finales</h2>
+  <div class="journal__q"><p>• ¿Qué fue lo más difícil?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito me resultó más fácil mantener?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo me siento hoy comparada con el día 1?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué quiero seguir haciendo a partir de ahora?</p><span class="field-line"></span></div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>RESULTADOS FINALES</span>
+      <span>36</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="workbook-motivo" data-page="37">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Workbook</span></div>
+    <div class="page-body">
+      
+
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Workbook — Fotografía editorial: cuaderno en blanco abierto sobre una manta de lino, luz suave de mañana, composición íntima y calma.</span>
+</div>
+<h1>Mi mayor motivo</h1>
+<p>¿Por qué realmente quiero sostener este cambio? Sé honesta contigo misma.</p>
+<div class="journal-lines"><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span></div>
+    </div>
+    <footer class="page-footer">
+      <span>WORKBOOK</span>
+      <span>37</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="workbook-recaidas" data-page="38">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Workbook</span></div>
+    <div class="page-body">
+      
+<h1>Mi plan para recaídas</h1>
+<p>Si me salto un día completo, esto es lo que voy a hacer:</p>
+<div class="step-list">
+  <div class="step-list__item"><span class="step-number">1</span><p>No abandono el protocolo — retomo al día siguiente en el mismo punto.</p></div><div class="step-list__item"><span class="step-number">2</span><p>Reviso qué lo causó, sin culpa — solo información para ajustar.</p></div><div class="step-list__item"><span class="step-number">3</span><p>Escribo aquí mi propio plan de acción:</p></div>
+</div>
+<div class="journal-lines"><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span></div>
+    </div>
+    <footer class="page-footer">
+      <span>WORKBOOK</span>
+      <span>38</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="carta-para-mi" data-page="39">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Para abrir al terminar el día 21</span></div>
+    <div class="page-body">
+      
+<h1>Carta para mí misma</h1>
+<div class="letter">
+  <p class="letter__salutation">Querida yo,</p>
+  <div class="journal-lines letter__lines"><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span></div>
+  <p class="letter__closing">Con cariño, la persona que decidió empezar.</p>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>CARTA PARA MÍ MISMA</span>
+      <span>39</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  page--certificate" id="certificado" data-page="40">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Certificado</span></div>
+    <div class="page-body">
+      
+<div class="certificate">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="certificate__seal" ><circle cx="12" cy="9" r="5.5"/><path d="m9 13.5-1.5 6L12 17l4.5 2.5-1.5-6"/></svg>
+  <h1 class="certificate__title">Certificado de constancia</h1>
+  <p class="eyebrow">Se certifica que</p>
+  <div class="certificate__name-line"></div>
+  <p>completó el Protocolo Adiós Barriga® — Método Integral de 21 Días, con dedicación y constancia, del día 1 al día 21.</p>
+  <div class="certificate__sign-row">
+    <span class="field-inline">Fecha <span class="field-line"></span></span>
+    <span class="field-inline">Firma <span class="field-line"></span></span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>CERTIFICADO</span>
+      <span>40</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="habitos-para-mantener" data-page="41">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Después del día 21</span></div>
+    <div class="page-body">
+      
+<h1>Hábitos para mantener el resultado</h1>
+<p>El protocolo no termina en el día 21 — es el comienzo de una nueva versión de ti. Estos son los 5 hábitos que ya forman parte de tu rutina y que sostienen el resultado en el tiempo.</p>
+<div class="habit-grid">
+  
+  <div class="pillar">
+    <span class="letter-badge">H</span>
+    <span class="pillar__title">Hidratación diaria</span>
+    <span class="pillar__body">Beber al menos 2 litros de agua por día. Es la base de la desinflamación y el metabolismo activo.</span>
+  </div>
+  <div class="pillar">
+    <span class="letter-badge">M</span>
+    <span class="pillar__title">Movimiento constante</span>
+    <span class="pillar__body">Caminar mínimo 30 minutos, 4 veces por semana. El movimiento regular es el mejor antiinflamatorio natural.</span>
+  </div>
+  <div class="pillar">
+    <span class="letter-badge">A</span>
+    <span class="pillar__title">Alimentación limpia</span>
+    <span class="pillar__body">Reducir ultraprocesados y gaseosas. Incluir proteína en todas las comidas principales del día.</span>
+  </div>
+  <div class="pillar">
+    <span class="letter-badge">D</span>
+    <span class="pillar__title">Descanso reparador</span>
+    <span class="pillar__body">Dormir entre 7 y 8 horas por noche — es cuando el cuerpo se repara y desinflama.</span>
+  </div>
+  <div class="pillar">
+    <span class="letter-badge">E</span>
+    <span class="pillar__title">Ejercicio abdominal</span>
+    <span class="pillar__body">Practicar ejercicio abdominal específico 3 veces por semana para mantener tono y postura.</span>
+  </div>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>HÁBITOS PARA MANTENER</span>
+      <span>41</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  " id="mensaje-final" data-page="42">
+  <div class="page-inner">
+    <div class="page-kicker"><span class="eyebrow">Mensaje final</span></div>
+    <div class="page-body">
+      
+<h1>¡Comparte tu historia!</h1>
+<p>Terminaste un protocolo de 21 días con dedicación y constancia. Eso cambió no solo tu cuerpo, sino tu confianza en lo que eres capaz de sostener.</p>
+<div class="achievement-grid">
+  
+  <div class="pillar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+    <span class="pillar__title">Medí</span>
+    <span class="pillar__body">Tomé mis medidas al inicio y al final para ver el cambio real.</span>
+  </div>
+  <div class="pillar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+    <span class="pillar__title">Completé</span>
+    <span class="pillar__body">Marqué cada uno de los 21 días con dedicación.</span>
+  </div>
+  <div class="pillar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+    <span class="pillar__title">Logré</span>
+    <span class="pillar__body">Reprogramé mi cuerpo y creé hábitos antiinflamatorios duraderos.</span>
+  </div>
+  <div class="pillar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+    <span class="pillar__title">Continúo</span>
+    <span class="pillar__body">Mantengo los hábitos para ampliar y sostener los resultados.</span>
+  </div>
+</div>
+<div class="closing-line">
+  <p class="h2">Protocolo Adiós Barriga® · Guía Práctica de 21 Días</p>
+  <p class="text-soft">Desinflamar · Perder medidas · Sentirte bien</p>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span>MENSAJE FINAL</span>
+      <span>42</span>
+    </footer>
+  </div>
+</section>
+
+<section class="page  page--back-cover" id="contraportada" data-page="43">
+  <div class="page-inner">
+    
+    <div class="page-body">
+      
+<div class="back-cover">
+  <h1>Protocolo Adiós Barriga®</h1>
+  <p class="editorial-quote editorial-quote--center">Un sistema simple. Un compromiso de 21 días. Resultados que puedes medir.</p>
+  <div class="back-cover__about">
+    <h3>Sobre este protocolo</h3>
+    <p class="text-soft">Este material fue creado como una guía práctica de bienestar y hábitos saludables. No sustituye orientación médica o nutricional profesional. Si tienes alguna condición de salud, consulta a un profesional antes de iniciar cualquier rutina de ejercicio o cambio alimentario.</p>
+  </div>
+  <p class="back-cover__copyright">© Salud en Equilibrio · Todos los derechos reservados</p>
+</div>
+    </div>
+    <footer class="page-footer">
+      <span></span>
+      <span>43</span>
+    </footer>
+  </div>
+</section>
+</main>
+<script>
+(function () {
+  'use strict';
+  var STORAGE_KEY = 'protocolo-adios-barriga:progreso';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; } catch (e) { state = {}; }
+
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { /* almacenamiento no disponible */ }
+  }
+
+  function keyFor(el, index) {
+    var page = el.closest('.page');
+    return (page ? page.id : 'global') + ':' + el.dataset.trackType + ':' + index;
+  }
+
+  function restoreAndBind(selector, type, activeClass) {
+    document.querySelectorAll(selector).forEach(function (group) {
+      group.dataset.trackType = type;
+      var items = Array.prototype.slice.call(group.children);
+      items.forEach(function (el, i) {
+        var k = keyFor(group, i);
+        if (state[k]) el.classList.add(activeClass);
+        el.addEventListener('click', function () {
+          el.classList.toggle(activeClass);
+          state[k] = el.classList.contains(activeClass);
+          save();
+        });
+      });
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    restoreAndBind('.water-tracker', 'water', 'is-filled');
+    restoreAndBind('.scale-tracker', 'scale', 'is-active');
+
+    document.querySelectorAll('.checklist__box').forEach(function (box, i) {
+      var k = 'checklist:' + i;
+      if (state[k]) box.classList.add('is-checked');
+      box.addEventListener('click', function () {
+        box.classList.toggle('is-checked');
+        state[k] = box.classList.contains('is-checked');
+        save();
+      });
+    });
+
+    var printButton = document.querySelector('.print-button');
+    if (printButton) {
+      printButton.addEventListener('click', function (e) {
+        e.preventDefault();
+        window.print();
+      });
+    }
+  });
+})();
+
+</script>
+</body>
+</html>

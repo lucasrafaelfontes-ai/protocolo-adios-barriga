@@ -1,0 +1,45 @@
+/* Reset e fundamentos */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-text);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink);
+  background: var(--color-stone);
+}
+
+h1, h2, h3, blockquote, p, ul, ol, dl, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, svg { max-width: 100%; display: block; }
+a { color: inherit; }
+
+h1, .h1 { font-family: var(--font-display); font-size: var(--fs-h1); line-height: var(--lh-heading); font-weight: 600; color: var(--color-forest); }
+h2, .h2 { font-family: var(--font-display); font-size: var(--fs-h2); line-height: var(--lh-heading); font-weight: 600; color: var(--color-forest); }
+h3, .h3 { font-family: var(--font-text); font-size: var(--fs-h3); font-weight: 700; letter-spacing: 0.02em; color: var(--color-forest); }
+
+.eyebrow {
+  font-family: var(--font-text);
+  font-size: var(--fs-micro);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-sage-deep);
+}
+
+blockquote.editorial-quote {
+  font-family: var(--font-display);
+  font-size: var(--fs-quote);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--color-forest);
+  border-left: 3px solid var(--color-week-accent, var(--color-sage));
+  padding-left: var(--sp-6);
+}
+
+.text-soft { color: var(--color-ink-soft); }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0; padding: 0; margin: -1px;
+}

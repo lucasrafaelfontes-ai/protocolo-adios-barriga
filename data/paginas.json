@@ -1,0 +1,260 @@
+{
+  "cover": {
+    "eyebrow": "Edición Premium · Guía Práctica",
+    "brand": "Protocolo",
+    "brandHighlight": "Adiós Barriga",
+    "registered": "®",
+    "subtitle": "Método Integral de 21 Días",
+    "tagline": "Un sistema simple para desinflamar, recuperar constancia y sentirte en control de tu cuerpo.",
+    "features": ["21 días guiados", "Movimiento · Alimentación · Hábito", "Mide tu progreso real"],
+    "footerLeft": "Salud en Equilibrio",
+    "photoDescription": "Fotografía editorial de portada: una mesa de madera clara con una taza de infusión, un cuaderno cerrado y una planta pequeña, luz de mañana entrando en diagonal, paleta verde sálvia y crema."
+  },
+
+  "toc": {
+    "eyebrow": "Índice",
+    "title": "Contenido de tu protocolo",
+    "sections": [
+      { "label": "Bienvenida", "id": "bienvenida" },
+      { "label": "Metodología", "id": "metodologia" },
+      { "label": "Qué esperar en 21 días", "id": "que-esperar" },
+      { "label": "Checklist de preparación", "id": "checklist-preparacion" },
+      { "label": "Evaluación inicial", "id": "evaluacion-inicial" },
+      { "label": "Capítulo 1 — Activación (días 1–7)", "id": "capitulo-1" },
+      { "label": "Capítulo 2 — Intensificación (días 8–14)", "id": "capitulo-2" },
+      { "label": "Mitad del camino", "id": "mitad-del-camino" },
+      { "label": "Capítulo 3 — Consolidación (días 15–21)", "id": "capitulo-3" },
+      { "label": "Calendario visual", "id": "calendario-visual" },
+      { "label": "Resultados finales", "id": "resultados-finales" },
+      { "label": "Workbook", "id": "workbook-motivo" },
+      { "label": "Certificado", "id": "certificado" },
+      { "label": "Hábitos para mantener", "id": "habitos-para-mantener" }
+    ]
+  },
+
+  "welcome": {
+    "eyebrow": "Bienvenida",
+    "title": "Antes de empezar",
+    "intro": [
+      "Si llegaste hasta aquí, probablemente conoces bien esa sensación: despertar, vestirte y sentir la barriga marcada. Pasar el día pensándolo. Disimular en las fotos. Sentir la ropa más ajustada al final de la tarde.",
+      "Ese malestar tiene una explicación real, no solo estética: la inflamación abdominal es una de las molestias que más incomoda en el día a día, incluso cuando no es el problema de salud más urgente. Este protocolo fue creado para atender exactamente eso — no con una dieta restrictiva ni una promesa imposible, sino con una rutina simple y diaria, sostenida durante 21 días."
+    ],
+    "quote": "Este protocolo no promete magia. Promete un sistema simple que, seguido con constancia, produce un resultado real y medible en 21 días.",
+    "pillars": [
+      { "letter": "21", "title": "Días", "body": "Un plan estructurado día a día, pensado para resultados reales y sostenibles." },
+      { "letter": "1", "title": "Ejercicio diario", "body": "Un movimiento específico por día para desinflamar y tonificar el abdomen." },
+      { "letter": "1", "title": "Hábito diario", "body": "Un único hábito alimentario antiinflamatorio para adoptar cada día." },
+      { "letter": "1", "title": "Consejo diario", "body": "Un pequeño ajuste de comportamiento que potencia y sostiene los resultados." }
+    ]
+  },
+
+  "methodology": {
+    "eyebrow": "Metodología",
+    "title": "Cómo funciona tu protocolo",
+    "intro": "Cada día trabaja sobre tres frentes al mismo tiempo. No necesitas hacer nada más que lo que está escrito ahí — el sistema ya fue pensado para ser simple.",
+    "pillars": [
+      { "code": "E", "title": "Ejercicio", "body": "Movimiento específico para el abdomen y reducción de inflamación. Corto, efectivo y adaptado a cada etapa del proceso." },
+      { "code": "A", "title": "Alimentación", "body": "Un único hábito alimentario para adoptar ese día. Sin dietas complicadas — solo un cambio concreto y alcanzable." },
+      { "code": "C", "title": "Consejo del día", "body": "Un pequeño ajuste de comportamiento que potencia los resultados y construye hábitos duraderos." }
+    ],
+    "goldenRule": {
+      "title": "Regla de oro",
+      "body": "Marca el día con un check en cuanto lo completes. El acto de marcar activa tu cerebro para continuar. No te saltees días — y si saltas uno, retoma sin culpa al día siguiente. La constancia importa más que la perfección."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        { "q": "¿Puedo hacer el protocolo si tengo una rutina de ejercicio distinta?", "a": "Sí. Los ejercicios diarios son un complemento corto — puedes mantener tu rutina actual y sumarlos sin conflicto." },
+        { "q": "¿Qué pasa si me salto un día completo?", "a": "Retoma al día siguiente en el mismo punto. El protocolo está pensado para adaptarse a tu vida real, no al revés." }
+      ]
+    }
+  },
+
+  "whatToExpect": {
+    "eyebrow": "Antes del día 1",
+    "title": "Qué esperar en los próximos 21 días",
+    "intro": "Cada semana de tu protocolo tiene un propósito distinto. Saber qué esperar te ayuda a sostener el proceso incluso en los días en que el progreso no se siente lineal — porque no lo es.",
+    "weeks": [
+      { "number": 1, "name": "Activación", "body": "Tu punto de partida. El objetivo de estos primeros 7 días es activar el cuerpo, retirar los factores inflamatorios más comunes de tu rutina diaria y construir el hábito de moverte todos los días — sin exigir perfección, solo constancia." },
+      { "number": 2, "name": "Intensificación", "body": "Tu cuerpo ya está adaptado a la rutina. Ahora es momento de subir un escalón: más intensidad en el movimiento, nuevos hábitos antiinflamatorios y los primeros cambios visibles en el espejo y en la ropa." },
+      { "number": 3, "name": "Consolidación", "body": "La semana decisiva. Tu cuerpo ya está reprogramado y tus hábitos casi automáticos. Ahora se trata de sostener el esfuerzo hasta el día 21, con resultados reales y medibles que vas a poder comparar con tu punto de partida." }
+    ],
+    "closingQuote": "El progreso se construye con pequeñas elecciones diarias."
+  },
+
+  "prepChecklist": {
+    "eyebrow": "Antes de empezar",
+    "title": "Checklist de preparación",
+    "intro": "Marca cada punto antes de iniciar el día 1. Un buen inicio hace que los primeros días sean mucho más fáciles de sostener.",
+    "items": [
+      "Elegí el día en que voy a empezar el protocolo",
+      "Tomé mis medidas iniciales (cintura, abdomen, cadera)",
+      "Definí un horario fijo para mi caminata o ejercicio diario",
+      "Retiré de casa los ultraprocesados que más me tientan",
+      "Tengo agua accesible durante el día (botella o jarra visible)",
+      "Avisé a alguien cercano sobre mi compromiso de 21 días"
+    ]
+  },
+
+  "initialAssessment": {
+    "eyebrow": "Punto de partida",
+    "title": "Tu evaluación inicial",
+    "intro": "Completa esta página antes del día 1. Va a ser tu referencia real de comparación al final de los 21 días — más importante que la báscula.",
+    "measurements": [
+      { "zone": "Cintura (2 dedos sobre el ombligo)" },
+      { "zone": "Abdomen (a la altura del ombligo)" },
+      { "zone": "Cadera (parte más ancha)" }
+    ],
+    "goalPrompt": "Mi objetivo con este protocolo",
+    "commitment": {
+      "title": "Mi compromiso",
+      "body": "Me comprometo a seguir este protocolo durante 21 días, sabiendo que no busco la perfección, sino la constancia. Voy a marcar cada día completado y voy a confiar en el proceso, incluso en los días difíciles."
+    }
+  },
+
+  "chapters": [
+    {
+      "number": 1, "week": 1, "name": "Activación",
+      "quote": "El progreso empieza con la decisión de empezar.",
+      "intro": "Esta semana no busca resultados espectaculares — busca activar tu cuerpo y retirar lo que sobra. Cada día suma una pieza simple: menos ultraprocesados, más agua, primeros movimientos conscientes. Al llegar al día 7 vas a tener la primera evidencia real de que puedes sostener este compromiso.",
+      "photoDescription": "Fotografía editorial de apertura de capítulo: primer plano de una planta brotando en una maceta de barro, luz de mañana, fondo desenfocado en tonos verde sálvia."
+    },
+    {
+      "number": 2, "week": 2, "name": "Intensificación",
+      "quote": "La constancia transforma lo que la intensidad sola no alcanza.",
+      "intro": "Tu cuerpo ya reconoce la rutina de la semana 1. Ahora subimos un escalón: un poco más de movimiento, hábitos alimentarios más específicos y los primeros cambios que vas a empezar a notar en el espejo y en cómo te queda la ropa.",
+      "photoDescription": "Fotografía editorial de apertura de capítulo: zapatillas de caminar junto a una puerta abierta hacia un jardín, luz de media mañana, composición serena."
+    },
+    {
+      "number": 3, "week": 3, "name": "Consolidación",
+      "quote": "No es magia, es repetición con propósito.",
+      "intro": "La semana decisiva. Tus hábitos ya están casi automáticos — esta semana se trata de sostenerlos hasta el final y de medir, con números reales, todo lo que construiste desde el día 1.",
+      "photoDescription": "Fotografía editorial de apertura de capítulo: manos sosteniendo una taza de infusión junto a una ventana con vista a un jardín, luz cálida de atardecer."
+    }
+  ],
+
+  "weeklyClose": [
+    {
+      "week": 1, "endDay": 7,
+      "title": "Fin de la Semana 1 — Activación",
+      "intro": "Toma tus medidas ahora y compáralas con tu punto de partida. Sentir el progreso — aunque sea pequeño — es lo que sostiene la constancia en la próxima semana."
+    },
+    {
+      "week": 2, "endDay": 14,
+      "title": "Fin de la Semana 2 — Intensificación",
+      "intro": "Vuelve a medir y compara con la semana pasada. Ya empezaste a construir algo que se sostiene solo — esta semana lo confirma con números."
+    },
+    {
+      "week": 3, "endDay": 21,
+      "title": "Fin de la Semana 3 — Consolidación",
+      "intro": "Última medición de la semana. Lo que sigue ya no es el protocolo — es tu nueva normalidad, y esta página es la prueba de cómo llegaste hasta acá."
+    }
+  ],
+  "weeklyJournalQuestions": [
+    "¿Qué día fue el más difícil y por qué?",
+    "¿Qué hábito nuevo se sintió más natural?",
+    "¿Cómo está tu energía comparada con el inicio de la semana?"
+  ],
+
+  "halfway": {
+    "eyebrow": "Mitad del camino",
+    "quote": "Tu cuerpo ya reconoce esta rutina. Confía en lo que construiste — lo que sigue es solo continuar.",
+    "photoDescription": "Fotografía editorial de página completa: sendero de piedra entre vegetación, luz de mediodía filtrada por hojas, sensación de camino a mitad de recorrido."
+  },
+
+  "calendarOverview": {
+    "eyebrow": "Visión general",
+    "title": "Calendario visual de los 21 días",
+    "intro": "Usa esta vista rápida para marcar tu progreso día a día de un vistazo."
+  },
+
+  "finalResults": {
+    "eyebrow": "¡Llegaste al día 21!",
+    "title": "Tus resultados finales",
+    "intro": "Completaste el protocolo. Ahora es momento de medir tus resultados finales y compararlos con tu punto de partida. Eres capaz de más de lo que creías el día 1.",
+    "measurements": [
+      { "zone": "Cintura" },
+      { "zone": "Abdomen" },
+      { "zone": "Cadera" }
+    ],
+    "remember": {
+      "title": "Recuerda",
+      "body": "En 21 días reprogramaste tu cuerpo, creaste nuevos hábitos y demostraste que eres capaz de comprometerte con tu bienestar. Eso no tiene precio."
+    },
+    "reflectionQuestions": [
+      "¿Qué fue lo más difícil?",
+      "¿Qué hábito me resultó más fácil mantener?",
+      "¿Cómo me siento hoy comparada con el día 1?",
+      "¿Qué quiero seguir haciendo a partir de ahora?"
+    ]
+  },
+
+  "workbook": {
+    "motive": {
+      "eyebrow": "Workbook",
+      "title": "Mi mayor motivo",
+      "prompt": "¿Por qué realmente quiero sostener este cambio? Sé honesta contigo misma.",
+      "photoDescription": "Fotografía editorial: cuaderno en blanco abierto sobre una manta de lino, luz suave de mañana, composición íntima y calma."
+    },
+    "relapsePlan": {
+      "eyebrow": "Workbook",
+      "title": "Mi plan para recaídas",
+      "intro": "Si me salto un día completo, esto es lo que voy a hacer:",
+      "steps": [
+        "No abandono el protocolo — retomo al día siguiente en el mismo punto.",
+        "Reviso qué lo causó, sin culpa — solo información para ajustar.",
+        "Escribo aquí mi propio plan de acción:"
+      ]
+    },
+    "letter": {
+      "eyebrow": "Para abrir al terminar el día 21",
+      "title": "Carta para mí misma",
+      "salutation": "Querida yo,",
+      "closing": "Con cariño, la persona que decidió empezar."
+    }
+  },
+
+  "certificate": {
+    "eyebrow": "Certificado",
+    "title": "Certificado de constancia",
+    "subtitle": "Se certifica que",
+    "body": "completó el Protocolo Adiós Barriga® — Método Integral de 21 Días, con dedicación y constancia, del día 1 al día 21.",
+    "dateLabel": "Fecha",
+    "signatureLabel": "Firma"
+  },
+
+  "habitsToMaintain": {
+    "eyebrow": "Después del día 21",
+    "title": "Hábitos para mantener el resultado",
+    "intro": "El protocolo no termina en el día 21 — es el comienzo de una nueva versión de ti. Estos son los 5 hábitos que ya forman parte de tu rutina y que sostienen el resultado en el tiempo.",
+    "habits": [
+      { "letter": "H", "title": "Hidratación diaria", "body": "Beber al menos 2 litros de agua por día. Es la base de la desinflamación y el metabolismo activo." },
+      { "letter": "M", "title": "Movimiento constante", "body": "Caminar mínimo 30 minutos, 4 veces por semana. El movimiento regular es el mejor antiinflamatorio natural." },
+      { "letter": "A", "title": "Alimentación limpia", "body": "Reducir ultraprocesados y gaseosas. Incluir proteína en todas las comidas principales del día." },
+      { "letter": "D", "title": "Descanso reparador", "body": "Dormir entre 7 y 8 horas por noche — es cuando el cuerpo se repara y desinflama." },
+      { "letter": "E", "title": "Ejercicio abdominal", "body": "Practicar ejercicio abdominal específico 3 veces por semana para mantener tono y postura." }
+    ]
+  },
+
+  "finalMessage": {
+    "eyebrow": "Mensaje final",
+    "title": "¡Comparte tu historia!",
+    "intro": "Terminaste un protocolo de 21 días con dedicación y constancia. Eso cambió no solo tu cuerpo, sino tu confianza en lo que eres capaz de sostener.",
+    "achievements": [
+      { "title": "Medí", "body": "Tomé mis medidas al inicio y al final para ver el cambio real." },
+      { "title": "Completé", "body": "Marqué cada uno de los 21 días con dedicación." },
+      { "title": "Logré", "body": "Reprogramé mi cuerpo y creé hábitos antiinflamatorios duraderos." },
+      { "title": "Continúo", "body": "Mantengo los hábitos para ampliar y sostener los resultados." }
+    ],
+    "closingLine": "Protocolo Adiós Barriga® · Guía Práctica de 21 Días",
+    "closingTagline": "Desinflamar · Perder medidas · Sentirte bien"
+  },
+
+  "backCover": {
+    "title": "Protocolo Adiós Barriga®",
+    "tagline": "Un sistema simple. Un compromiso de 21 días. Resultados que puedes medir.",
+    "aboutTitle": "Sobre este protocolo",
+    "aboutBody": "Este material fue creado como una guía práctica de bienestar y hábitos saludables. No sustituye orientación médica o nutricional profesional. Si tienes alguna condición de salud, consulta a un profesional antes de iniciar cualquier rutina de ejercicio o cambio alimentario.",
+    "copyright": "© Salud en Equilibrio · Todos los derechos reservados"
+  }
+}
