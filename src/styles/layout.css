@@ -1,6 +1,8 @@
 /* Layout de pantalla — la vista impresa vive en print.css */
 
+html { scroll-behavior: smooth; }
 body { padding: var(--sp-12) 0; }
+.page { scroll-margin-top: var(--sp-8); }
 
 .book {
   display: flex;
@@ -28,10 +30,14 @@ body { padding: var(--sp-12) 0; }
 }
 .page-body { display: flex; flex-direction: column; gap: var(--sp-6); flex: 1; min-height: 0; }
 
-.print-button {
+.review-nav {
   position: fixed;
   top: var(--sp-4); right: var(--sp-4);
   z-index: 10;
+  display: flex;
+  gap: var(--sp-2);
+}
+.review-nav__link {
   background: var(--color-forest);
   color: var(--color-cream);
   font-family: var(--font-text);
@@ -41,7 +47,10 @@ body { padding: var(--sp-12) 0; }
   padding: var(--sp-3) var(--sp-4);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
+  border: none;
+  cursor: pointer;
 }
+.review-nav__link:hover { background: var(--color-sage-deep); }
 
 /* ---------- Portada ---------- */
 .page--cover .page-inner { padding: var(--sp-12); }
@@ -62,7 +71,13 @@ body { padding: var(--sp-12) 0; }
 /* ---------- Índice ---------- */
 .toc-list { display: flex; flex-direction: column; gap: var(--sp-4); }
 .toc-list__item { display: flex; align-items: baseline; gap: var(--sp-2); font-family: var(--font-display); color: var(--color-forest); }
+.toc-list__item a { color: inherit; text-decoration: none; }
+.toc-list__item a:hover { color: var(--color-sage-deep); text-decoration: underline; }
 .toc-list__dots { flex: 1; border-bottom: 1px dotted var(--color-stone); height: 0.6em; }
+
+.page-filler-photo { flex: 1; display: flex; min-height: 0; }
+.page-filler-photo .photo-placeholder { min-height: 0; }
+.page-filler-photo .photo-placeholder { flex: 1; }
 
 /* ---------- Pillar grid variantes ---------- */
 .pillar-grid--4 { grid-template-columns: repeat(4, 1fr); }
@@ -117,6 +132,9 @@ body { padding: var(--sp-12) 0; }
 /* ---------- Cierre de semana / Workbook ---------- */
 .journal { display: flex; flex-direction: column; gap: var(--sp-4); }
 .journal__q { display: flex; flex-direction: column; gap: var(--sp-2); }
+.journal--grow { flex: 1; min-height: 0; }
+.journal--grow .journal__questions { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.journal--grow .journal__q .field-line { min-height: 2.4em; }
 .step-list { display: flex; flex-direction: column; gap: var(--sp-4); }
 .step-list__item { display: flex; gap: var(--sp-3); align-items: flex-start; }
 .step-list__item > div { display: flex; flex-direction: column; gap: 4px; }

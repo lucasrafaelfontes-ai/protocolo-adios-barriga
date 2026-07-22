@@ -152,6 +152,7 @@
 /* ---------- Diário / nota livre ---------- */
 .journal-lines { display: flex; flex-direction: column; gap: var(--sp-5, 20px); }
 .journal-lines .field-line { min-height: 1.8em; }
+.journal-lines--grow { flex: 1; justify-content: space-between; }
 
 /* ---------- Tabela de medidas ---------- */
 .measure-table { width: 100%; border-collapse: collapse; }

@@ -42,13 +42,5 @@
         save();
       });
     });
-
-    var printButton = document.querySelector('.print-button');
-    if (printButton) {
-      printButton.addEventListener('click', function (e) {
-        e.preventDefault();
-        window.print();
-      });
-    }
   });
 })();

@@ -274,6 +274,7 @@ blockquote.editorial-quote {
 /* ---------- Diário / nota livre ---------- */
 .journal-lines { display: flex; flex-direction: column; gap: var(--sp-5, 20px); }
 .journal-lines .field-line { min-height: 1.8em; }
+.journal-lines--grow { flex: 1; justify-content: space-between; }
 
 /* ---------- Tabela de medidas ---------- */
 .measure-table { width: 100%; border-collapse: collapse; }
@@ -394,7 +395,9 @@ blockquote.editorial-quote {
 
 /* Layout de pantalla — la vista impresa vive en print.css */
 
+html { scroll-behavior: smooth; }
 body { padding: var(--sp-12) 0; }
+.page { scroll-margin-top: var(--sp-8); }
 
 .book {
   display: flex;
@@ -422,10 +425,14 @@ body { padding: var(--sp-12) 0; }
 }
 .page-body { display: flex; flex-direction: column; gap: var(--sp-6); flex: 1; min-height: 0; }
 
-.print-button {
+.review-nav {
   position: fixed;
   top: var(--sp-4); right: var(--sp-4);
   z-index: 10;
+  display: flex;
+  gap: var(--sp-2);
+}
+.review-nav__link {
   background: var(--color-forest);
   color: var(--color-cream);
   font-family: var(--font-text);
@@ -435,7 +442,10 @@ body { padding: var(--sp-12) 0; }
   padding: var(--sp-3) var(--sp-4);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
+  border: none;
+  cursor: pointer;
 }
+.review-nav__link:hover { background: var(--color-sage-deep); }
 
 /* ---------- Portada ---------- */
 .page--cover .page-inner { padding: var(--sp-12); }
@@ -456,7 +466,13 @@ body { padding: var(--sp-12) 0; }
 /* ---------- Índice ---------- */
 .toc-list { display: flex; flex-direction: column; gap: var(--sp-4); }
 .toc-list__item { display: flex; align-items: baseline; gap: var(--sp-2); font-family: var(--font-display); color: var(--color-forest); }
+.toc-list__item a { color: inherit; text-decoration: none; }
+.toc-list__item a:hover { color: var(--color-sage-deep); text-decoration: underline; }
 .toc-list__dots { flex: 1; border-bottom: 1px dotted var(--color-stone); height: 0.6em; }
+
+.page-filler-photo { flex: 1; display: flex; min-height: 0; }
+.page-filler-photo .photo-placeholder { min-height: 0; }
+.page-filler-photo .photo-placeholder { flex: 1; }
 
 /* ---------- Pillar grid variantes ---------- */
 .pillar-grid--4 { grid-template-columns: repeat(4, 1fr); }
@@ -511,6 +527,9 @@ body { padding: var(--sp-12) 0; }
 /* ---------- Cierre de semana / Workbook ---------- */
 .journal { display: flex; flex-direction: column; gap: var(--sp-4); }
 .journal__q { display: flex; flex-direction: column; gap: var(--sp-2); }
+.journal--grow { flex: 1; min-height: 0; }
+.journal--grow .journal__questions { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.journal--grow .journal__q .field-line { min-height: 2.4em; }
 .step-list { display: flex; flex-direction: column; gap: var(--sp-4); }
 .step-list__item { display: flex; gap: var(--sp-3); align-items: flex-start; }
 .step-list__item > div { display: flex; flex-direction: column; gap: 4px; }
@@ -548,7 +567,7 @@ body { padding: var(--sp-12) 0; }
   html, body { background: var(--color-cream); }
   body { padding: 0; }
 
-  .no-print, .print-button { display: none !important; }
+  .no-print, .review-nav { display: none !important; }
 
   .book { gap: 0; }
 
@@ -569,7 +588,10 @@ body { padding: var(--sp-12) 0; }
 </style>
 </head>
 <body>
-<a href="#indice" class="print-button no-print">Imprimir / exportar en PDF</a>
+<nav class="review-nav no-print">
+  <a href="#indice" class="review-nav__link">Índice</a>
+  <button type="button" class="review-nav__link" onclick="window.print()">Imprimir / exportar en PDF</button>
+</nav>
 <main class="book">
 
 <section class="page  page--cover" id="cover" data-page="">
@@ -609,7 +631,7 @@ body { padding: var(--sp-12) 0; }
       
 <h1>Contenido de tu protocolo</h1>
 <ol class="toc-list">
-  <li class="toc-list__item"><span>Bienvenida</span><span class="toc-list__dots"></span><span>02</span></li><li class="toc-list__item"><span>Metodología</span><span class="toc-list__dots"></span><span>03</span></li><li class="toc-list__item"><span>Qué esperar en 21 días</span><span class="toc-list__dots"></span><span>04</span></li><li class="toc-list__item"><span>Checklist de preparación</span><span class="toc-list__dots"></span><span>05</span></li><li class="toc-list__item"><span>Evaluación inicial</span><span class="toc-list__dots"></span><span>06</span></li><li class="toc-list__item"><span>Capítulo 1 — Activación (días 1–7)</span><span class="toc-list__dots"></span><span>07</span></li><li class="toc-list__item"><span>Capítulo 2 — Intensificación (días 8–14)</span><span class="toc-list__dots"></span><span>16</span></li><li class="toc-list__item"><span>Mitad del camino</span><span class="toc-list__dots"></span><span>25</span></li><li class="toc-list__item"><span>Capítulo 3 — Consolidación (días 15–21)</span><span class="toc-list__dots"></span><span>26</span></li><li class="toc-list__item"><span>Calendario visual</span><span class="toc-list__dots"></span><span>35</span></li><li class="toc-list__item"><span>Resultados finales</span><span class="toc-list__dots"></span><span>36</span></li><li class="toc-list__item"><span>Workbook</span><span class="toc-list__dots"></span><span>37</span></li><li class="toc-list__item"><span>Certificado</span><span class="toc-list__dots"></span><span>40</span></li><li class="toc-list__item"><span>Hábitos para mantener</span><span class="toc-list__dots"></span><span>41</span></li>
+  <li class="toc-list__item"><a href="#bienvenida">Bienvenida</a><span class="toc-list__dots"></span><span>02</span></li><li class="toc-list__item"><a href="#metodologia">Metodología</a><span class="toc-list__dots"></span><span>03</span></li><li class="toc-list__item"><a href="#que-esperar">Qué esperar en 21 días</a><span class="toc-list__dots"></span><span>04</span></li><li class="toc-list__item"><a href="#checklist-preparacion">Checklist de preparación</a><span class="toc-list__dots"></span><span>05</span></li><li class="toc-list__item"><a href="#evaluacion-inicial">Evaluación inicial</a><span class="toc-list__dots"></span><span>06</span></li><li class="toc-list__item"><a href="#capitulo-1">Capítulo 1 — Activación (días 1–7)</a><span class="toc-list__dots"></span><span>07</span></li><li class="toc-list__item"><a href="#capitulo-2">Capítulo 2 — Intensificación (días 8–14)</a><span class="toc-list__dots"></span><span>16</span></li><li class="toc-list__item"><a href="#mitad-del-camino">Mitad del camino</a><span class="toc-list__dots"></span><span>25</span></li><li class="toc-list__item"><a href="#capitulo-3">Capítulo 3 — Consolidación (días 15–21)</a><span class="toc-list__dots"></span><span>26</span></li><li class="toc-list__item"><a href="#calendario-visual">Calendario visual</a><span class="toc-list__dots"></span><span>35</span></li><li class="toc-list__item"><a href="#resultados-finales">Resultados finales</a><span class="toc-list__dots"></span><span>36</span></li><li class="toc-list__item"><a href="#workbook-motivo">Workbook</a><span class="toc-list__dots"></span><span>37</span></li><li class="toc-list__item"><a href="#certificado">Certificado</a><span class="toc-list__dots"></span><span>40</span></li><li class="toc-list__item"><a href="#habitos-para-mantener">Hábitos para mantener</a><span class="toc-list__dots"></span><span>41</span></li>
 </ol>
     </div>
     <footer class="page-footer">
@@ -650,6 +672,10 @@ body { padding: var(--sp-12) 0; }
     <span class="pillar__body">Un pequeño ajuste de comportamiento que potencia y sostiene los resultados.</span>
   </div>
 </div>
+<div class="page-filler-photo">
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Bienvenida — Fotografía editorial: manos sosteniendo una taza de infusión caliente sobre una mesa de madera clara, cuaderno cerrado al lado, luz suave de mañana, atmósfera de inicio calmo.</span>
+</div></div>
     </div>
     <footer class="page-footer">
       <span>BIENVENIDA</span>
@@ -741,6 +767,10 @@ body { padding: var(--sp-12) 0; }
   </div>
 </div>
 <blockquote class="editorial-quote editorial-quote--center">El progreso se construye con pequeñas elecciones diarias.</blockquote>
+<div class="page-filler-photo">
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Qué esperar — Fotografía editorial: calendario o agenda abierta sobre una superficie de madera clara, una pluma al lado, luz natural suave, sensación de planificación tranquila.</span>
+</div></div>
     </div>
     <footer class="page-footer">
       <span>QUÉ ESPERAR</span>
@@ -759,6 +789,10 @@ body { padding: var(--sp-12) 0; }
 <div class="checklist">
   <div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Elegí el día en que voy a empezar el protocolo</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Tomé mis medidas iniciales (cintura, abdomen, cadera)</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Definí un horario fijo para mi caminata o ejercicio diario</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Retiré de casa los ultraprocesados que más me tientan</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Tengo agua accesible durante el día (botella o jarra visible)</span></div><div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">Avisé a alguien cercano sobre mi compromiso de 21 días</span></div>
 </div>
+<div class="page-filler-photo">
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Checklist de preparación — Fotografía editorial: una botella de agua reutilizable y una toalla doblada junto a zapatillas de caminar, luz natural de mañana sobre piso de madera, sensación de preparación tranquila.</span>
+</div></div>
     </div>
     <footer class="page-footer">
       <span>CHECKLIST DE PREPARACIÓN</span>
@@ -1393,9 +1427,11 @@ body { padding: var(--sp-12) 0; }
     <tr><td>Cadera</td><td><span class="field-line"></span></td></tr>
   </tbody>
 </table>
-<div class="journal">
+<div class="journal journal--grow">
   <h2>Diario de la semana</h2>
-  <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+  <div class="journal__questions">
+    <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+  </div>
 </div>
     </div>
     <footer class="page-footer">
@@ -1998,9 +2034,11 @@ body { padding: var(--sp-12) 0; }
     <tr><td>Cadera</td><td><span class="field-line"></span></td></tr>
   </tbody>
 </table>
-<div class="journal">
+<div class="journal journal--grow">
   <h2>Diario de la semana</h2>
-  <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+  <div class="journal__questions">
+    <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+  </div>
 </div>
     </div>
     <footer class="page-footer">
@@ -2623,9 +2661,11 @@ body { padding: var(--sp-12) 0; }
     <tr><td>Cadera</td><td><span class="field-line"></span></td></tr>
   </tbody>
 </table>
-<div class="journal">
+<div class="journal journal--grow">
   <h2>Diario de la semana</h2>
-  <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+  <div class="journal__questions">
+    <div class="journal__q"><p>• ¿Qué día fue el más difícil y por qué?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Qué hábito nuevo se sintió más natural?</p><span class="field-line"></span></div><div class="journal__q"><p>• ¿Cómo está tu energía comparada con el inicio de la semana?</p><span class="field-line"></span></div>
+  </div>
 </div>
     </div>
     <footer class="page-footer">
@@ -2723,7 +2763,7 @@ body { padding: var(--sp-12) 0; }
 <div class="step-list">
   <div class="step-list__item"><span class="step-number">1</span><p>No abandono el protocolo — retomo al día siguiente en el mismo punto.</p></div><div class="step-list__item"><span class="step-number">2</span><p>Reviso qué lo causó, sin culpa — solo información para ajustar.</p></div><div class="step-list__item"><span class="step-number">3</span><p>Escribo aquí mi propio plan de acción:</p></div>
 </div>
-<div class="journal-lines"><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span></div>
+<div class="journal-lines journal-lines--grow"><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span><span class="field-line"></span></div>
     </div>
     <footer class="page-footer">
       <span>WORKBOOK</span>
@@ -2828,7 +2868,7 @@ body { padding: var(--sp-12) 0; }
 <div class="achievement-grid">
   
   <div class="pillar">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="3.5" y="8" width="17" height="8" rx="1.5"/><path d="M7 8v3M10.5 8v3M14 8v3M17.5 8v3"/></svg>
     <span class="pillar__title">Medí</span>
     <span class="pillar__body">Tomé mis medidas al inicio y al final para ver el cambio real.</span>
   </div>
@@ -2838,12 +2878,12 @@ body { padding: var(--sp-12) 0; }
     <span class="pillar__body">Marqué cada uno de los 21 días con dedicación.</span>
   </div>
   <div class="pillar">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><circle cx="12" cy="9" r="5.5"/><path d="m9 13.5-1.5 6L12 17l4.5 2.5-1.5-6"/></svg>
     <span class="pillar__title">Logré</span>
     <span class="pillar__body">Reprogramé mi cuerpo y creé hábitos antiinflamatorios duraderos.</span>
   </div>
   <div class="pillar">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.3 2.3L16 9.5"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pillar__icon" ><path d="M5 19c8-1 13-6 14-14-8 1-13 6-14 14Z"/><path d="M6.5 17.5 15 9"/></svg>
     <span class="pillar__title">Continúo</span>
     <span class="pillar__body">Mantengo los hábitos para ampliar y sostener los resultados.</span>
   </div>
@@ -2852,6 +2892,10 @@ body { padding: var(--sp-12) 0; }
   <p class="h2">Protocolo Adiós Barriga® · Guía Práctica de 21 Días</p>
   <p class="text-soft">Desinflamar · Perder medidas · Sentirte bien</p>
 </div>
+<div class="page-filler-photo">
+<div class="photo-placeholder">
+  <span class="photo-placeholder__caption">Mensaje final — Fotografía editorial: ventana abierta con cortina de lino moviéndose suavemente, luz dorada de atardecer entrando, planta verde en el borde, sensación de cierre cálido y esperanzador.</span>
+</div></div>
     </div>
     <footer class="page-footer">
       <span>MENSAJE FINAL</span>
@@ -2927,14 +2971,6 @@ body { padding: var(--sp-12) 0; }
         save();
       });
     });
-
-    var printButton = document.querySelector('.print-button');
-    if (printButton) {
-      printButton.addEventListener('click', function (e) {
-        e.preventDefault();
-        window.print();
-      });
-    }
   });
 })();
 

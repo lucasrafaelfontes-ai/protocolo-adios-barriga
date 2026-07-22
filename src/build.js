@@ -85,7 +85,10 @@ ${styles}
 </style>
 </head>
 <body>
-<a href="#indice" class="print-button no-print">Imprimir / exportar en PDF</a>
+<nav class="review-nav no-print">
+  <a href="#indice" class="review-nav__link">Índice</a>
+  <button type="button" class="review-nav__link" onclick="window.print()">Imprimir / exportar en PDF</button>
+</nav>
 <main class="book">
 ${html}
 </main>

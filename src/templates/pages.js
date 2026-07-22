@@ -34,7 +34,7 @@ function toc(d, pageNumberOf) {
 <ol class="toc-list">
   ${d.sections.map(s => {
     const num = pageNumberOf(s.id);
-    return `<li class="toc-list__item"><span>${escapeHtml(s.label)}</span><span class="toc-list__dots"></span>${num ? `<span>${num}</span>` : ''}</li>`;
+    return `<li class="toc-list__item"><a href="#${s.id}">${escapeHtml(s.label)}</a><span class="toc-list__dots"></span>${num ? `<span>${num}</span>` : ''}</li>`;
   }).join('')}
 </ol>`
   };
@@ -54,7 +54,8 @@ ${d.intro.map(p => `<p>${escapeHtml(p)}</p>`).join('')}
     <span class="pillar__title">${escapeHtml(p.title)}</span>
     <span class="pillar__body">${escapeHtml(p.body)}</span>
   </div>`).join('')}
-</div>`
+</div>
+<div class="page-filler-photo">${photoPlaceholder(d.photoDescription, 'Bienvenida')}</div>`
   };
 }
 
@@ -105,7 +106,8 @@ function whatToExpect(d) {
     </div>
   </div>`).join('')}
 </div>
-<blockquote class="editorial-quote editorial-quote--center">${escapeHtml(d.closingQuote)}</blockquote>`
+<blockquote class="editorial-quote editorial-quote--center">${escapeHtml(d.closingQuote)}</blockquote>
+<div class="page-filler-photo">${photoPlaceholder(d.photoDescription, 'Qué esperar')}</div>`
   };
 }
 
@@ -117,7 +119,8 @@ function prepChecklist(d) {
 <p>${escapeHtml(d.intro)}</p>
 <div class="checklist">
   ${d.items.map(item => `<div class="checklist__item"><span class="checklist__box"></span><span class="checklist__text">${escapeHtml(item)}</span></div>`).join('')}
-</div>`
+</div>
+<div class="page-filler-photo">${photoPlaceholder(d.photoDescription, 'Checklist de preparación')}</div>`
   };
 }
 
@@ -178,9 +181,11 @@ function weeklyClose(w, questions) {
     <tr><td>Cadera</td><td><span class="field-line"></span></td></tr>
   </tbody>
 </table>
-<div class="journal">
+<div class="journal journal--grow">
   <h2>Diario de la semana</h2>
-  ${questions.map(q => `<div class="journal__q"><p>• ${escapeHtml(q)}</p><span class="field-line"></span></div>`).join('')}
+  <div class="journal__questions">
+    ${questions.map(q => `<div class="journal__q"><p>• ${escapeHtml(q)}</p><span class="field-line"></span></div>`).join('')}
+  </div>
 </div>`
   };
 }
@@ -255,7 +260,7 @@ function workbookRelapse(d) {
 <div class="step-list">
   ${d.steps.map((s, i) => `<div class="step-list__item"><span class="step-number">${i + 1}</span><p>${escapeHtml(s)}</p></div>`).join('')}
 </div>
-<div class="journal-lines">${'<span class="field-line"></span>'.repeat(4)}</div>`
+<div class="journal-lines journal-lines--grow">${'<span class="field-line"></span>'.repeat(7)}</div>`
   };
 }
 
@@ -314,9 +319,9 @@ function finalMessage(d) {
 <h1>${escapeHtml(d.title)}</h1>
 <p>${escapeHtml(d.intro)}</p>
 <div class="achievement-grid">
-  ${d.achievements.map(a => `
+  ${d.achievements.map((a, i) => `
   <div class="pillar">
-    ${icon('checklist', 'class="pillar__icon"')}
+    ${icon(['measure', 'checklist', 'certificate', 'leaf'][i] || 'checklist', 'class="pillar__icon"')}
     <span class="pillar__title">${escapeHtml(a.title)}</span>
     <span class="pillar__body">${escapeHtml(a.body)}</span>
   </div>`).join('')}
@@ -324,7 +329,8 @@ function finalMessage(d) {
 <div class="closing-line">
   <p class="h2">${escapeHtml(d.closingLine)}</p>
   <p class="text-soft">${escapeHtml(d.closingTagline)}</p>
-</div>`
+</div>
+<div class="page-filler-photo">${photoPlaceholder(d.photoDescription, 'Mensaje final')}</div>`
   };
 }
 

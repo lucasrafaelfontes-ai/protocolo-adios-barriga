@@ -6,7 +6,7 @@
   html, body { background: var(--color-cream); }
   body { padding: 0; }
 
-  .no-print, .print-button { display: none !important; }
+  .no-print, .review-nav { display: none !important; }
 
   .book { gap: 0; }
 

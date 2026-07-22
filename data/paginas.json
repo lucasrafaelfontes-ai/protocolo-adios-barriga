@@ -45,7 +45,8 @@
       { "letter": "1", "title": "Ejercicio diario", "body": "Un movimiento específico por día para desinflamar y tonificar el abdomen." },
       { "letter": "1", "title": "Hábito diario", "body": "Un único hábito alimentario antiinflamatorio para adoptar cada día." },
       { "letter": "1", "title": "Consejo diario", "body": "Un pequeño ajuste de comportamiento que potencia y sostiene los resultados." }
-    ]
+    ],
+    "photoDescription": "Fotografía editorial: manos sosteniendo una taza de infusión caliente sobre una mesa de madera clara, cuaderno cerrado al lado, luz suave de mañana, atmósfera de inicio calmo."
   },
 
   "methodology": {
@@ -79,7 +80,8 @@
       { "number": 2, "name": "Intensificación", "body": "Tu cuerpo ya está adaptado a la rutina. Ahora es momento de subir un escalón: más intensidad en el movimiento, nuevos hábitos antiinflamatorios y los primeros cambios visibles en el espejo y en la ropa." },
       { "number": 3, "name": "Consolidación", "body": "La semana decisiva. Tu cuerpo ya está reprogramado y tus hábitos casi automáticos. Ahora se trata de sostener el esfuerzo hasta el día 21, con resultados reales y medibles que vas a poder comparar con tu punto de partida." }
     ],
-    "closingQuote": "El progreso se construye con pequeñas elecciones diarias."
+    "closingQuote": "El progreso se construye con pequeñas elecciones diarias.",
+    "photoDescription": "Fotografía editorial: calendario o agenda abierta sobre una superficie de madera clara, una pluma al lado, luz natural suave, sensación de planificación tranquila."
   },
 
   "prepChecklist": {
@@ -93,7 +95,8 @@
       "Retiré de casa los ultraprocesados que más me tientan",
       "Tengo agua accesible durante el día (botella o jarra visible)",
       "Avisé a alguien cercano sobre mi compromiso de 21 días"
-    ]
+    ],
+    "photoDescription": "Fotografía editorial: una botella de agua reutilizable y una toalla doblada junto a zapatillas de caminar, luz natural de mañana sobre piso de madera, sensación de preparación tranquila."
   },
 
   "initialAssessment": {
@@ -247,7 +250,8 @@
       { "title": "Continúo", "body": "Mantengo los hábitos para ampliar y sostener los resultados." }
     ],
     "closingLine": "Protocolo Adiós Barriga® · Guía Práctica de 21 Días",
-    "closingTagline": "Desinflamar · Perder medidas · Sentirte bien"
+    "closingTagline": "Desinflamar · Perder medidas · Sentirte bien",
+    "photoDescription": "Fotografía editorial: ventana abierta con cortina de lino moviéndose suavemente, luz dorada de atardecer entrando, planta verde en el borde, sensación de cierre cálido y esperanzador."
   },
 
   "backCover": {
